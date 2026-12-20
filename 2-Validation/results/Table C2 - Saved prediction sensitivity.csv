@@ -1,0 +1,64 @@
+﻿endpoint,scheme,model,repeats,full_n,verified_n,full_MAE,verified_MAE
+Boiling Point,cluster_nested,composition_plus_topology_ridge,1,66,64,31.02027290610187,31.225684425735526
+Boiling Point,cluster_nested,composition_ridge,1,66,64,34.59438547131464,33.363505335088796
+Boiling Point,cluster_nested,topology_selected_ridge,1,66,64,39.07745913127565,38.20364209561596
+Boiling Point,random_nested,composition_plus_topology_ridge,3,66,64,31.044455604284064,31.220037611674837
+Boiling Point,random_nested,composition_ridge,3,66,64,32.226854777716056,31.986279477406708
+Boiling Point,random_nested,topology_selected_ridge,3,66,64,43.53551992240372,41.85766477921849
+Boiling Point,scaffold_nested,composition_plus_topology_ridge,1,66,64,37.95466177176011,38.6492939597905
+Boiling Point,scaffold_nested,composition_ridge,1,66,64,32.4876271046674,32.68814377140752
+Boiling Point,scaffold_nested,topology_selected_ridge,1,66,64,49.53433816698703,48.42645175328397
+Enthalpy of vaporization,cluster_nested,composition_plus_topology_ridge,1,66,63,5.566294674202587,5.319610036833088
+Enthalpy of vaporization,cluster_nested,composition_ridge,1,66,63,5.809279625726878,5.440668125609989
+Enthalpy of vaporization,cluster_nested,topology_selected_ridge,1,66,63,7.7549458992748335,7.312674179888041
+Enthalpy of vaporization,random_nested,composition_plus_topology_ridge,3,66,63,5.5508773311180315,5.245045468003957
+Enthalpy of vaporization,random_nested,composition_ridge,3,66,63,5.564511743770155,5.12347687291591
+Enthalpy of vaporization,random_nested,topology_selected_ridge,3,66,63,7.858528510460579,7.095151647103292
+Enthalpy of vaporization,scaffold_nested,composition_plus_topology_ridge,1,66,63,6.554131512393367,6.225415978909942
+Enthalpy of vaporization,scaffold_nested,composition_ridge,1,66,63,6.010808110800534,5.560729206678241
+Enthalpy of vaporization,scaffold_nested,topology_selected_ridge,1,66,63,8.617294462765988,7.953391110216343
+Flash Point,cluster_nested,composition_plus_topology_ridge,1,66,64,24.16701576656555,24.78845410038966
+Flash Point,cluster_nested,composition_ridge,1,66,64,25.862532059993843,25.275737917499754
+Flash Point,cluster_nested,topology_selected_ridge,1,66,64,26.511041429857787,25.91712349533283
+Flash Point,random_nested,composition_plus_topology_ridge,3,66,64,22.610078683669844,22.900915148367154
+Flash Point,random_nested,composition_ridge,3,66,64,21.640188071453274,21.509306280507243
+Flash Point,random_nested,topology_selected_ridge,3,66,64,27.6152721536677,26.828594959586106
+Flash Point,scaffold_nested,composition_plus_topology_ridge,1,66,64,26.0156084857038,26.466920243839233
+Flash Point,scaffold_nested,composition_ridge,1,66,64,21.93420280181626,21.94299437923912
+Flash Point,scaffold_nested,topology_selected_ridge,1,66,64,31.284235655629367,30.603650081717714
+Molar refractivity,cluster_nested,composition_plus_topology_ridge,1,66,64,1.1778430016531192,1.1443023830748302
+Molar refractivity,cluster_nested,composition_ridge,1,66,64,1.2806238787601678,1.2803098109445488
+Molar refractivity,cluster_nested,topology_selected_ridge,1,66,64,4.097103130331684,3.940327773453187
+Molar refractivity,random_nested,composition_plus_topology_ridge,3,66,64,1.136931187196462,1.0880265818995156
+Molar refractivity,random_nested,composition_ridge,3,66,64,1.198741421238801,1.1892947728820664
+Molar refractivity,random_nested,topology_selected_ridge,3,66,64,3.7158223596116993,3.65019788721082
+Molar refractivity,scaffold_nested,composition_plus_topology_ridge,1,66,64,1.2085197184226253,1.1580042679740092
+Molar refractivity,scaffold_nested,composition_ridge,1,66,64,1.1899322364855964,1.193847567649496
+Molar refractivity,scaffold_nested,topology_selected_ridge,1,66,64,4.349280448248776,4.2185506508018165
+Molar volume,cluster_nested,composition_plus_topology_ridge,1,66,64,9.109044776790867,8.355398934612817
+Molar volume,cluster_nested,composition_ridge,1,66,64,9.494889392644172,8.973317452493156
+Molar volume,cluster_nested,topology_selected_ridge,1,66,64,15.381298936146774,14.500255858157601
+Molar volume,random_nested,composition_plus_topology_ridge,3,66,64,9.448312231413018,8.767244369283562
+Molar volume,random_nested,composition_ridge,3,66,64,10.460670952672169,9.826022250582907
+Molar volume,random_nested,topology_selected_ridge,3,66,64,14.643527880278553,13.858920534199518
+Molar volume,scaffold_nested,composition_plus_topology_ridge,1,66,64,8.998512655137821,8.421017837696107
+Molar volume,scaffold_nested,composition_ridge,1,66,64,9.983028762343398,9.43368012933835
+Molar volume,scaffold_nested,topology_selected_ridge,1,66,64,14.098790405586257,13.34647576057874
+Polarizability,cluster_nested,composition_plus_topology_ridge,1,66,64,0.4724537446997186,0.45798841120330636
+Polarizability,cluster_nested,composition_ridge,1,66,64,0.5025357397625241,0.503008288878086
+Polarizability,cluster_nested,topology_selected_ridge,1,66,64,1.6237300595942605,1.5617327172577626
+Polarizability,random_nested,composition_plus_topology_ridge,3,66,64,0.4532967303186624,0.4329791294808219
+Polarizability,random_nested,composition_ridge,3,66,64,0.4759432890019358,0.4718837706566459
+Polarizability,random_nested,topology_selected_ridge,3,66,64,1.4754479418767672,1.4492729684831587
+Polarizability,scaffold_nested,composition_plus_topology_ridge,1,66,64,0.4836498833348866,0.46276436424480405
+Polarizability,scaffold_nested,composition_ridge,1,66,64,0.47065960281887304,0.4716426508453739
+Polarizability,scaffold_nested,topology_selected_ridge,1,66,64,1.7242554127895264,1.672323856969391
+Surface tension,cluster_nested,composition_plus_topology_ridge,1,66,64,8.495358516637841,8.180398465749558
+Surface tension,cluster_nested,composition_ridge,1,66,64,8.434915387170763,8.158125408384787
+Surface tension,cluster_nested,topology_selected_ridge,1,66,64,8.50394825172715,7.84325007012035
+Surface tension,random_nested,composition_plus_topology_ridge,3,66,64,6.906671914147912,6.84798725970922
+Surface tension,random_nested,composition_ridge,3,66,64,7.764210642828021,7.620826327636546
+Surface tension,random_nested,topology_selected_ridge,3,66,64,8.381393170574766,7.688131458202752
+Surface tension,scaffold_nested,composition_plus_topology_ridge,1,66,64,8.615439605345479,8.442851680475796
+Surface tension,scaffold_nested,composition_ridge,1,66,64,8.165516805427947,8.104311272220503
+Surface tension,scaffold_nested,topology_selected_ridge,1,66,64,8.984476790376782,8.42351487155483

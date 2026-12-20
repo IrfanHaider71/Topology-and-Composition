@@ -25,6 +25,15 @@ The study examines what molecular topology adds to size and composition in the p
 
 Study IDs D001–D066 connect the files. The modelling CSV uses the same inputs as the manuscript. The provenance CSV gives the values used for modelling and the matching database records, with units, methods and conditions where documented. The timestamps in the PubChem metadata identify structure queries. The ChemSpider dates identify the later property checks. To join predictions to saved fits, use property, validation scheme, repeat, model and fold.
 
+## Evidence for source and validation checks
+
+- **Endpoint provenance and scoring sensitivity.** The [record audit](1-Descriptor/data/endpoint_provenance.csv) contains all 462 compound–attribute pairs, including the modelled value, audited prediction, form match, displayed unit, available conditions and verification date. The [verified-pair scoring table](2-Validation/results/Table%20C2%20-%20Saved%20prediction%20sensitivity.csv) compares full-panel and verified-subset MAE with the same held-out predictions. Reproduce it with [score_verified_endpoints.py](2-Validation/scripts/score_verified_endpoints.py).
+- **Structural group allocation.** The [outer-fold table](2-Validation/results/Table%20D1%20-%20Original%20grouped%20folds.csv) gives test-set sizes, group counts and fold-level metrics. The [repeated grouped comparison](2-Validation/results/Table%20D2%20-%20Repeated%20grouped%20CX%20comparisons.csv) gives paired complexity MAEs for ten allocations per scheme. The [compound-level predictions](2-Validation/predictions/repeated_grouped_cx.csv) provide seed and group memberships. Reproduce the tables with [repeat_grouped_validation.py](2-Validation/scripts/repeat_grouped_validation.py).
+- **Surface tension.** The [compound-level error table](2-Validation/results/Table%20E1%20-%20Surface%20tension%20compound%20errors.csv) links signed and absolute errors to the audited records. The [scoring sensitivity table](2-Validation/results/Table%20E2%20-%20Surface%20tension%20scoring%20sensitivity.csv) reports MAE and R² for the full and verified samples. Reproduce both with [analyze_surface_tension.py](2-Validation/scripts/analyze_surface_tension.py).
+- **Compound data and reproducibility.** Join [compounds.csv](1-Descriptor/data/compounds.csv) and [descriptors.csv](1-Descriptor/features/descriptors.csv) by study ID for the structures, property values and graph sizes. Property units follow manuscript Table 1 and the displayed units in the record audit. The [validation settings](2-Validation/validation/) and [held-out predictions](2-Validation/predictions/) provide the complete train/test assignments, selected settings, outcomes and compound predictions.
+
+The three sensitivity scripts write CSVs to the local `derived/` directory. Compare those files with the named reference CSVs under `2-Validation/results/`. Use `python -B verify.py` to check the tracked data and saved out-of-fold results.
+
 ## Reproduce the analysis
 
 Run these commands from the repository root with Python 3.12. Use a separate copy for the optional refits, which write to the results, predictions and validation directories.
