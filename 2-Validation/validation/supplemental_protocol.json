@@ -1,0 +1,9 @@
+{
+  "purpose": "Outcome-independent fingerprint-cluster stress test and incremental-information comparisons",
+  "seed": 20261011,
+  "clustering": "RDKit Butina on 2048-bit radius-2 Morgan fingerprint Tanimoto distances, cutoff 0.45, reordering=True; clusters are fixed from structures only",
+  "validation": "Five-fold nested GroupKFold for clusters; identical random and exact-scaffold folds to the primary experiment for incremental models",
+  "incremental_models": "Ridge on size plus the combined 20 indices, and composition plus the combined 20 indices; alpha 0.1/10/1000 selected by inner-fold MAE",
+  "scope": "Supplementary analysis specified before inspecting model performance; not included in the primary procedure's permutation significance claim",
+  "limitations": "Butina cluster separation does not guarantee a universal upper bound on cross-cluster pairwise similarity; record nearest-training similarity for each held-out compound"
+}

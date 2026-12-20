@@ -1,0 +1,1591 @@
+property,validation,fold,descriptor,heldout_MAE_increase
+Molar volume,random_nested,0,zagreb1,0.7290210570455085
+Molar volume,random_nested,0,zagreb2,0.0018133977077788189
+Molar volume,random_nested,0,randic,3.1644520161586858
+Molar volume,random_nested,0,abc,1.8369979715145277
+Molar volume,random_nested,0,ga,1.7128244198824447
+Molar volume,random_nested,0,harmonic,2.450108343520223
+Molar volume,random_nested,0,sum_connectivity,3.1403343373672965
+Molar volume,random_nested,0,forgotten,-0.018102296763078486
+Molar volume,random_nested,0,hyper_zagreb,-0.004550322333990664
+Molar volume,random_nested,0,sombor,-0.08460108002166003
+Molar volume,random_nested,0,reduced_sombor,-0.19467620452522
+Molar volume,random_nested,0,neighbor_zagreb1,0.40963484506540765
+Molar volume,random_nested,0,neighbor_zagreb2,1.144496772121434
+Molar volume,random_nested,0,wiener,0.4413197105507418
+Molar volume,random_nested,0,harary,0.5896688420604136
+Molar volume,random_nested,0,hyper_wiener,-0.05514744095831965
+Molar volume,random_nested,0,eccentric_connectivity,4.179774689894994
+Molar volume,random_nested,0,degree_distance,0.24243946099249455
+Molar volume,random_nested,0,gutman,0.18859143629711142
+Molar volume,random_nested,0,balaban_j,0.4773856845120328
+Molar volume,random_nested,1,zagreb1,1.7525382488399934
+Molar volume,random_nested,1,zagreb2,0.007814684399483695
+Molar volume,random_nested,1,randic,8.178991647450719
+Molar volume,random_nested,1,abc,6.509571126344079
+Molar volume,random_nested,1,ga,7.6148140880624
+Molar volume,random_nested,1,harmonic,10.544342135032927
+Molar volume,random_nested,1,sum_connectivity,6.965071950460437
+Molar volume,random_nested,1,forgotten,-0.06405406848021541
+Molar volume,random_nested,1,hyper_zagreb,0.018982866977423286
+Molar volume,random_nested,1,sombor,1.560954620155195
+Molar volume,random_nested,1,reduced_sombor,0.09871202874711607
+Molar volume,random_nested,1,neighbor_zagreb1,1.7471767986128668
+Molar volume,random_nested,1,neighbor_zagreb2,3.7479400663094617
+Molar volume,random_nested,2,zagreb1,-1.1298857196580088
+Molar volume,random_nested,2,zagreb2,67.4874450689428
+Molar volume,random_nested,2,randic,5.64080654096419
+Molar volume,random_nested,2,abc,47.40690868472942
+Molar volume,random_nested,2,ga,13.497151513036902
+Molar volume,random_nested,2,harmonic,20.91518787483411
+Molar volume,random_nested,2,sum_connectivity,25.540686096514733
+Molar volume,random_nested,2,forgotten,23.884553474987577
+Molar volume,random_nested,2,hyper_zagreb,9.341032250345604
+Molar volume,random_nested,2,sombor,6.552237618758258
+Molar volume,random_nested,2,reduced_sombor,-0.9736254878993726
+Molar volume,random_nested,2,neighbor_zagreb1,4.745715064417303
+Molar volume,random_nested,2,neighbor_zagreb2,5.415498848915332
+Molar volume,random_nested,3,zagreb1,0.30946064209817836
+Molar volume,random_nested,3,zagreb2,38.36800464369674
+Molar volume,random_nested,3,randic,9.834893008156767
+Molar volume,random_nested,3,abc,3.165865122468163
+Molar volume,random_nested,3,ga,-0.29268424985065805
+Molar volume,random_nested,3,harmonic,17.736233137410476
+Molar volume,random_nested,3,sum_connectivity,6.959145638239457
+Molar volume,random_nested,3,forgotten,14.058687698006167
+Molar volume,random_nested,3,hyper_zagreb,3.6064857453919217
+Molar volume,random_nested,3,sombor,0.8948088022234068
+Molar volume,random_nested,3,reduced_sombor,0.08422648873909182
+Molar volume,random_nested,3,neighbor_zagreb1,0.7230502001668782
+Molar volume,random_nested,3,neighbor_zagreb2,6.001485195989527
+Molar volume,random_nested,4,zagreb1,4.695359453233323
+Molar volume,random_nested,4,zagreb2,28.831086545511567
+Molar volume,random_nested,4,randic,2.5840563661980793
+Molar volume,random_nested,4,abc,22.19783599130984
+Molar volume,random_nested,4,ga,18.73398075870573
+Molar volume,random_nested,4,harmonic,7.1788224011915815
+Molar volume,random_nested,4,sum_connectivity,16.335051451579535
+Molar volume,random_nested,4,forgotten,11.497500472187253
+Molar volume,random_nested,4,hyper_zagreb,3.3495662098375094
+Molar volume,random_nested,4,sombor,6.96551551545074
+Molar volume,random_nested,4,reduced_sombor,2.4985109308337914
+Molar volume,random_nested,4,neighbor_zagreb1,1.2607907776429947
+Molar volume,random_nested,4,neighbor_zagreb2,2.535861261055437
+Molar volume,scaffold_nested,0,zagreb1,0.8499561136479443
+Molar volume,scaffold_nested,0,zagreb2,47.95357901301868
+Molar volume,scaffold_nested,0,randic,1.979575403647257
+Molar volume,scaffold_nested,0,abc,28.028401978801703
+Molar volume,scaffold_nested,0,ga,15.240028220639378
+Molar volume,scaffold_nested,0,harmonic,6.0309164846635515
+Molar volume,scaffold_nested,0,sum_connectivity,14.983644044004365
+Molar volume,scaffold_nested,0,forgotten,17.82843480920494
+Molar volume,scaffold_nested,0,hyper_zagreb,7.9558605587209
+Molar volume,scaffold_nested,0,sombor,5.769117203444142
+Molar volume,scaffold_nested,0,reduced_sombor,0.32286508472360714
+Molar volume,scaffold_nested,0,neighbor_zagreb1,0.06836139311046949
+Molar volume,scaffold_nested,0,neighbor_zagreb2,3.636273908406627
+Molar volume,scaffold_nested,1,zagreb1,0.648738173774736
+Molar volume,scaffold_nested,1,zagreb2,34.36869407923331
+Molar volume,scaffold_nested,1,randic,1.7130824302163095
+Molar volume,scaffold_nested,1,abc,21.558186381892554
+Molar volume,scaffold_nested,1,ga,12.734802522911846
+Molar volume,scaffold_nested,1,harmonic,11.262621056567047
+Molar volume,scaffold_nested,1,sum_connectivity,16.271973332804055
+Molar volume,scaffold_nested,1,forgotten,10.607513595403757
+Molar volume,scaffold_nested,1,hyper_zagreb,6.787115441478564
+Molar volume,scaffold_nested,1,sombor,4.711299492086967
+Molar volume,scaffold_nested,1,reduced_sombor,1.8317434624683355
+Molar volume,scaffold_nested,1,neighbor_zagreb1,3.3484564826563172
+Molar volume,scaffold_nested,1,neighbor_zagreb2,-0.16392419166655614
+Molar volume,scaffold_nested,2,zagreb1,0.3455357928997017
+Molar volume,scaffold_nested,2,zagreb2,49.893882854313645
+Molar volume,scaffold_nested,2,randic,2.924606429326133
+Molar volume,scaffold_nested,2,abc,20.480761986330222
+Molar volume,scaffold_nested,2,ga,18.08554495128824
+Molar volume,scaffold_nested,2,harmonic,17.917228167028775
+Molar volume,scaffold_nested,2,sum_connectivity,16.22478417398768
+Molar volume,scaffold_nested,2,forgotten,17.840290038211172
+Molar volume,scaffold_nested,2,hyper_zagreb,1.4871857475217987
+Molar volume,scaffold_nested,2,sombor,4.1148050900949285
+Molar volume,scaffold_nested,2,reduced_sombor,-0.39210574866867665
+Molar volume,scaffold_nested,2,neighbor_zagreb1,0.014795447720436528
+Molar volume,scaffold_nested,2,neighbor_zagreb2,2.9345465047996706
+Molar volume,scaffold_nested,3,zagreb1,1.173978085522986
+Molar volume,scaffold_nested,3,zagreb2,58.86174325863885
+Molar volume,scaffold_nested,3,randic,0.3679906057822599
+Molar volume,scaffold_nested,3,abc,23.326335420826318
+Molar volume,scaffold_nested,3,ga,30.584803863640218
+Molar volume,scaffold_nested,3,harmonic,20.371067465579337
+Molar volume,scaffold_nested,3,sum_connectivity,29.972431990773003
+Molar volume,scaffold_nested,3,forgotten,13.95478412278158
+Molar volume,scaffold_nested,3,hyper_zagreb,12.310947462772017
+Molar volume,scaffold_nested,3,sombor,8.302825696591487
+Molar volume,scaffold_nested,3,reduced_sombor,9.68523095719559
+Molar volume,scaffold_nested,3,neighbor_zagreb1,6.206493770764783
+Molar volume,scaffold_nested,3,neighbor_zagreb2,3.672426071487054
+Molar volume,scaffold_nested,4,zagreb1,-0.0070501099226561335
+Molar volume,scaffold_nested,4,zagreb2,25.877766699792495
+Molar volume,scaffold_nested,4,randic,10.14854738580902
+Molar volume,scaffold_nested,4,abc,16.246801041332535
+Molar volume,scaffold_nested,4,ga,-0.05748800671159486
+Molar volume,scaffold_nested,4,harmonic,4.187659289954155
+Molar volume,scaffold_nested,4,sum_connectivity,6.9524072938144545
+Molar volume,scaffold_nested,4,forgotten,7.669272409567083
+Molar volume,scaffold_nested,4,hyper_zagreb,2.6405922915011275
+Molar volume,scaffold_nested,4,sombor,0.8080820313235968
+Molar volume,scaffold_nested,4,reduced_sombor,4.376302107570111
+Molar volume,scaffold_nested,4,neighbor_zagreb1,8.31875486822079
+Molar volume,scaffold_nested,4,neighbor_zagreb2,5.8857047713308805
+Molecular weight,random_nested,0,zagreb1,8.10277489609798
+Molecular weight,random_nested,0,zagreb2,1.8047856272145837
+Molecular weight,random_nested,0,randic,62.2185380902079
+Molecular weight,random_nested,0,abc,4.5614564500590244
+Molecular weight,random_nested,0,ga,31.820310638325463
+Molecular weight,random_nested,0,harmonic,9.969908166756404
+Molecular weight,random_nested,0,sum_connectivity,0.03269197093296903
+Molecular weight,random_nested,0,forgotten,5.670363000190773
+Molecular weight,random_nested,0,hyper_zagreb,0.41896343374075756
+Molecular weight,random_nested,0,sombor,-0.15619608427033568
+Molecular weight,random_nested,0,reduced_sombor,19.318590526878307
+Molecular weight,random_nested,0,neighbor_zagreb1,9.719736972753244
+Molecular weight,random_nested,0,neighbor_zagreb2,-0.3359281468139244
+Molecular weight,random_nested,1,zagreb1,4.547423757674237
+Molecular weight,random_nested,1,zagreb2,0.023653881934056997
+Molecular weight,random_nested,1,randic,29.805068433534437
+Molecular weight,random_nested,1,abc,-0.05861643864628796
+Molecular weight,random_nested,1,ga,23.99135059933472
+Molecular weight,random_nested,1,harmonic,0.8170925213827621
+Molecular weight,random_nested,1,sum_connectivity,1.636558663107967
+Molecular weight,random_nested,1,forgotten,9.961595711409862
+Molecular weight,random_nested,1,hyper_zagreb,2.6140048162681353
+Molecular weight,random_nested,1,sombor,-0.3275681990383756
+Molecular weight,random_nested,1,reduced_sombor,11.580487697902566
+Molecular weight,random_nested,1,neighbor_zagreb1,11.340178267715862
+Molecular weight,random_nested,1,neighbor_zagreb2,9.785573296552368
+Molecular weight,random_nested,1,wiener,17.24500618111571
+Molecular weight,random_nested,1,harary,54.36397448788423
+Molecular weight,random_nested,1,hyper_wiener,20.55789066990338
+Molecular weight,random_nested,1,eccentric_connectivity,34.1398994873059
+Molecular weight,random_nested,1,degree_distance,0.410256847298794
+Molecular weight,random_nested,1,gutman,21.127861845513205
+Molecular weight,random_nested,1,balaban_j,0.6652618682128975
+Molecular weight,random_nested,2,zagreb1,-0.06390224651165503
+Molecular weight,random_nested,2,zagreb2,6.999020293578124
+Molecular weight,random_nested,2,randic,22.19246764198843
+Molecular weight,random_nested,2,abc,1.6003454585610073
+Molecular weight,random_nested,2,ga,26.586592828242296
+Molecular weight,random_nested,2,harmonic,0.305487708844975
+Molecular weight,random_nested,2,sum_connectivity,4.6417560440907835
+Molecular weight,random_nested,2,forgotten,6.370202895473825
+Molecular weight,random_nested,2,hyper_zagreb,5.397171922340119
+Molecular weight,random_nested,2,sombor,0.40324359979450364
+Molecular weight,random_nested,2,reduced_sombor,24.30761742548009
+Molecular weight,random_nested,2,neighbor_zagreb1,18.431152520233447
+Molecular weight,random_nested,2,neighbor_zagreb2,9.98537327484399
+Molecular weight,random_nested,2,wiener,13.602185930144358
+Molecular weight,random_nested,2,harary,72.8970206554296
+Molecular weight,random_nested,2,hyper_wiener,13.629110939669925
+Molecular weight,random_nested,2,eccentric_connectivity,37.80001433430607
+Molecular weight,random_nested,2,degree_distance,0.14252000079824612
+Molecular weight,random_nested,2,gutman,10.851581735030697
+Molecular weight,random_nested,2,balaban_j,0.023871768239276392
+Molecular weight,random_nested,3,zagreb1,2.3187706413424642
+Molecular weight,random_nested,3,zagreb2,7.158324814146295
+Molecular weight,random_nested,3,randic,22.682924163579436
+Molecular weight,random_nested,3,abc,9.300655703472307
+Molecular weight,random_nested,3,ga,-1.7088515433321092
+Molecular weight,random_nested,3,harmonic,4.24290519763732
+Molecular weight,random_nested,3,sum_connectivity,2.9649096008999627
+Molecular weight,random_nested,3,forgotten,21.254299653785942
+Molecular weight,random_nested,3,hyper_zagreb,14.970895079644716
+Molecular weight,random_nested,3,sombor,7.955005336366185
+Molecular weight,random_nested,3,reduced_sombor,23.963572205508665
+Molecular weight,random_nested,3,neighbor_zagreb1,10.763074226419851
+Molecular weight,random_nested,3,neighbor_zagreb2,17.374395398183484
+Molecular weight,random_nested,3,wiener,0.20938569963524642
+Molecular weight,random_nested,3,harary,9.288903534568107
+Molecular weight,random_nested,3,hyper_wiener,1.6661493787826707
+Molecular weight,random_nested,3,eccentric_connectivity,30.265758955267085
+Molecular weight,random_nested,3,degree_distance,1.0235913768334768
+Molecular weight,random_nested,3,gutman,-1.0816749347261176
+Molecular weight,random_nested,3,balaban_j,1.4833710238213782
+Molecular weight,random_nested,4,zagreb1,4.132208429995542
+Molecular weight,random_nested,4,zagreb2,0.8043264184570184
+Molecular weight,random_nested,4,randic,19.247045257606466
+Molecular weight,random_nested,4,abc,0.24879617706044144
+Molecular weight,random_nested,4,ga,14.012874228086043
+Molecular weight,random_nested,4,harmonic,-0.2436542834055569
+Molecular weight,random_nested,4,sum_connectivity,0.4170672313248385
+Molecular weight,random_nested,4,forgotten,4.983499492376296
+Molecular weight,random_nested,4,hyper_zagreb,-0.6237104547104538
+Molecular weight,random_nested,4,sombor,-0.37133231736336325
+Molecular weight,random_nested,4,reduced_sombor,10.587672331297725
+Molecular weight,random_nested,4,neighbor_zagreb1,7.123344356267944
+Molecular weight,random_nested,4,neighbor_zagreb2,4.944983624391755
+Molecular weight,random_nested,4,wiener,5.5521520062467085
+Molecular weight,random_nested,4,harary,29.98237024547337
+Molecular weight,random_nested,4,hyper_wiener,9.951612807106338
+Molecular weight,random_nested,4,eccentric_connectivity,20.882027616674694
+Molecular weight,random_nested,4,degree_distance,0.6898187897479865
+Molecular weight,random_nested,4,gutman,16.584110543211153
+Molecular weight,random_nested,4,balaban_j,-0.0009018634845247675
+Molecular weight,scaffold_nested,0,zagreb1,10.796951221608927
+Molecular weight,scaffold_nested,0,zagreb2,2.9582981881641937
+Molecular weight,scaffold_nested,0,randic,75.55785034642551
+Molecular weight,scaffold_nested,0,abc,9.199240131700325
+Molecular weight,scaffold_nested,0,ga,46.149444285433184
+Molecular weight,scaffold_nested,0,harmonic,8.819552632375979
+Molecular weight,scaffold_nested,0,sum_connectivity,1.4771900243946525
+Molecular weight,scaffold_nested,0,forgotten,14.835095728649836
+Molecular weight,scaffold_nested,0,hyper_zagreb,3.2095740887182003
+Molecular weight,scaffold_nested,0,sombor,-0.6243728873397654
+Molecular weight,scaffold_nested,0,reduced_sombor,32.65445627976539
+Molecular weight,scaffold_nested,0,neighbor_zagreb1,15.54369871447347
+Molecular weight,scaffold_nested,0,neighbor_zagreb2,-0.02526056762475761
+Molecular weight,scaffold_nested,1,zagreb1,6.578618971486708
+Molecular weight,scaffold_nested,1,zagreb2,0.04188171998793457
+Molecular weight,scaffold_nested,1,randic,19.337503801456034
+Molecular weight,scaffold_nested,1,abc,0.22291516360692967
+Molecular weight,scaffold_nested,1,ga,20.284679277508808
+Molecular weight,scaffold_nested,1,harmonic,2.518529612944853
+Molecular weight,scaffold_nested,1,sum_connectivity,2.386994194365292
+Molecular weight,scaffold_nested,1,forgotten,13.07377118172496
+Molecular weight,scaffold_nested,1,hyper_zagreb,6.367041167692209
+Molecular weight,scaffold_nested,1,sombor,0.13147200000121656
+Molecular weight,scaffold_nested,1,reduced_sombor,8.558474611308878
+Molecular weight,scaffold_nested,1,neighbor_zagreb1,8.668758604300233
+Molecular weight,scaffold_nested,1,neighbor_zagreb2,0.358013850366094
+Molecular weight,scaffold_nested,1,wiener,22.671338512827244
+Molecular weight,scaffold_nested,1,harary,32.95467229533165
+Molecular weight,scaffold_nested,1,hyper_wiener,14.633758412595421
+Molecular weight,scaffold_nested,1,eccentric_connectivity,35.33976574276166
+Molecular weight,scaffold_nested,1,degree_distance,1.9673392922331303
+Molecular weight,scaffold_nested,1,gutman,32.35270442814493
+Molecular weight,scaffold_nested,1,balaban_j,0.6990556147667583
+Molecular weight,scaffold_nested,2,zagreb1,0.12046727492526976
+Molecular weight,scaffold_nested,2,zagreb2,11.483549931565493
+Molecular weight,scaffold_nested,2,randic,27.868051841801492
+Molecular weight,scaffold_nested,2,abc,1.7292205723033205
+Molecular weight,scaffold_nested,2,ga,5.957978621499422
+Molecular weight,scaffold_nested,2,harmonic,2.5984802136890424
+Molecular weight,scaffold_nested,2,sum_connectivity,-0.15971258504723912
+Molecular weight,scaffold_nested,2,forgotten,6.784472212629299
+Molecular weight,scaffold_nested,2,hyper_zagreb,5.738776545947439
+Molecular weight,scaffold_nested,2,sombor,1.8910294484066603
+Molecular weight,scaffold_nested,2,reduced_sombor,19.91818691682155
+Molecular weight,scaffold_nested,2,neighbor_zagreb1,8.908702426881925
+Molecular weight,scaffold_nested,2,neighbor_zagreb2,21.194961247165804
+Molecular weight,scaffold_nested,2,wiener,17.16261799537712
+Molecular weight,scaffold_nested,2,harary,49.153290702817
+Molecular weight,scaffold_nested,2,hyper_wiener,0.7609466519365607
+Molecular weight,scaffold_nested,2,eccentric_connectivity,21.294738282606627
+Molecular weight,scaffold_nested,2,degree_distance,4.296711716593487
+Molecular weight,scaffold_nested,2,gutman,33.28695119608239
+Molecular weight,scaffold_nested,2,balaban_j,0.7927980699647925
+Molecular weight,scaffold_nested,3,wiener,23.58732612207778
+Molecular weight,scaffold_nested,3,harary,72.88186156873262
+Molecular weight,scaffold_nested,3,hyper_wiener,2.711348717219107
+Molecular weight,scaffold_nested,3,eccentric_connectivity,40.62611262530602
+Molecular weight,scaffold_nested,3,degree_distance,-1.1655176735618595
+Molecular weight,scaffold_nested,3,gutman,8.095300624849509
+Molecular weight,scaffold_nested,3,balaban_j,-1.001033498359546
+Molecular weight,scaffold_nested,4,zagreb1,8.88850838142758
+Molecular weight,scaffold_nested,4,zagreb2,0.059035771591269895
+Molecular weight,scaffold_nested,4,randic,76.96062688933395
+Molecular weight,scaffold_nested,4,abc,3.7293859035395878
+Molecular weight,scaffold_nested,4,ga,46.32712794718364
+Molecular weight,scaffold_nested,4,harmonic,16.64988172461802
+Molecular weight,scaffold_nested,4,sum_connectivity,-0.08290010348432393
+Molecular weight,scaffold_nested,4,forgotten,19.356856462138676
+Molecular weight,scaffold_nested,4,hyper_zagreb,6.672707686913368
+Molecular weight,scaffold_nested,4,sombor,-0.07059201728066444
+Molecular weight,scaffold_nested,4,reduced_sombor,40.03156113801183
+Molecular weight,scaffold_nested,4,neighbor_zagreb1,20.751646814855214
+Molecular weight,scaffold_nested,4,neighbor_zagreb2,0.9645860376267305
+Heavy Atom Count,random_nested,0,zagreb1,0.1607067416205202
+Heavy Atom Count,random_nested,0,zagreb2,0.10603874455336788
+Heavy Atom Count,random_nested,0,randic,1.523668470209269
+Heavy Atom Count,random_nested,0,abc,0.8657489431437215
+Heavy Atom Count,random_nested,0,ga,0.09084686815118134
+Heavy Atom Count,random_nested,0,harmonic,0.9259792566444647
+Heavy Atom Count,random_nested,0,sum_connectivity,0.6578918544890714
+Heavy Atom Count,random_nested,0,forgotten,0.26344152207120786
+Heavy Atom Count,random_nested,0,hyper_zagreb,0.06484348302688976
+Heavy Atom Count,random_nested,0,sombor,0.3305057975447038
+Heavy Atom Count,random_nested,0,reduced_sombor,0.5030726848816153
+Heavy Atom Count,random_nested,0,neighbor_zagreb1,0.3759911257184558
+Heavy Atom Count,random_nested,0,neighbor_zagreb2,0.5378875049354781
+Heavy Atom Count,random_nested,0,wiener,0.6564046253338096
+Heavy Atom Count,random_nested,0,harary,0.897420205049392
+Heavy Atom Count,random_nested,0,hyper_wiener,0.2567895332057017
+Heavy Atom Count,random_nested,0,eccentric_connectivity,0.18529990278761524
+Heavy Atom Count,random_nested,0,degree_distance,0.2305320175185678
+Heavy Atom Count,random_nested,0,gutman,1.2971266394942487
+Heavy Atom Count,random_nested,0,balaban_j,0.08307458981311519
+Heavy Atom Count,random_nested,1,zagreb1,0.1833790131795751
+Heavy Atom Count,random_nested,1,zagreb2,0.21621560912712195
+Heavy Atom Count,random_nested,1,randic,2.312152648552756
+Heavy Atom Count,random_nested,1,abc,1.070772317239403
+Heavy Atom Count,random_nested,1,ga,0.032075782082677265
+Heavy Atom Count,random_nested,1,harmonic,1.3380318608983122
+Heavy Atom Count,random_nested,1,sum_connectivity,0.7977748591755383
+Heavy Atom Count,random_nested,1,forgotten,0.5479428965770845
+Heavy Atom Count,random_nested,1,hyper_zagreb,0.1617716789895755
+Heavy Atom Count,random_nested,1,sombor,0.4596125231734933
+Heavy Atom Count,random_nested,1,reduced_sombor,0.7582335449430325
+Heavy Atom Count,random_nested,1,neighbor_zagreb1,0.5537251035066328
+Heavy Atom Count,random_nested,1,neighbor_zagreb2,0.7922590421987676
+Heavy Atom Count,random_nested,1,wiener,0.7185599909010701
+Heavy Atom Count,random_nested,1,harary,1.3602498735310005
+Heavy Atom Count,random_nested,1,hyper_wiener,0.20266852603653057
+Heavy Atom Count,random_nested,1,eccentric_connectivity,0.2352715680223875
+Heavy Atom Count,random_nested,1,degree_distance,0.1933771768479327
+Heavy Atom Count,random_nested,1,gutman,1.1684102348002798
+Heavy Atom Count,random_nested,1,balaban_j,0.20960254078413393
+Heavy Atom Count,random_nested,2,zagreb1,0.2121441462554154
+Heavy Atom Count,random_nested,2,zagreb2,0.2022374485379687
+Heavy Atom Count,random_nested,2,randic,1.92001184486529
+Heavy Atom Count,random_nested,2,abc,1.5069771000624594
+Heavy Atom Count,random_nested,2,ga,0.02257065868619319
+Heavy Atom Count,random_nested,2,harmonic,1.3335990649801268
+Heavy Atom Count,random_nested,2,sum_connectivity,0.9607269158050595
+Heavy Atom Count,random_nested,2,forgotten,0.6748433151863205
+Heavy Atom Count,random_nested,2,hyper_zagreb,0.13596647212161045
+Heavy Atom Count,random_nested,2,sombor,0.5669404743176797
+Heavy Atom Count,random_nested,2,reduced_sombor,0.8997414991283275
+Heavy Atom Count,random_nested,2,neighbor_zagreb1,0.7650733052771571
+Heavy Atom Count,random_nested,2,neighbor_zagreb2,0.8160396977660203
+Heavy Atom Count,random_nested,2,wiener,0.3814154018640973
+Heavy Atom Count,random_nested,2,harary,1.3147458113558201
+Heavy Atom Count,random_nested,2,hyper_wiener,0.03176382855920845
+Heavy Atom Count,random_nested,2,eccentric_connectivity,0.28972868544029595
+Heavy Atom Count,random_nested,2,degree_distance,0.08247683080576397
+Heavy Atom Count,random_nested,2,gutman,0.6197217385557524
+Heavy Atom Count,random_nested,2,balaban_j,0.32729459646076464
+Heavy Atom Count,random_nested,3,zagreb1,0.2227228928170229
+Heavy Atom Count,random_nested,3,zagreb2,0.02917873008073236
+Heavy Atom Count,random_nested,3,randic,1.9220487859750914
+Heavy Atom Count,random_nested,3,abc,1.143226758331787
+Heavy Atom Count,random_nested,3,ga,0.13238712846688527
+Heavy Atom Count,random_nested,3,harmonic,1.1665547562701495
+Heavy Atom Count,random_nested,3,sum_connectivity,0.8811349545506632
+Heavy Atom Count,random_nested,3,forgotten,0.7353954186904254
+Heavy Atom Count,random_nested,3,hyper_zagreb,0.2814199973045864
+Heavy Atom Count,random_nested,3,sombor,0.528229125795258
+Heavy Atom Count,random_nested,3,reduced_sombor,0.9038373917468915
+Heavy Atom Count,random_nested,3,neighbor_zagreb1,0.8432037852664708
+Heavy Atom Count,random_nested,3,neighbor_zagreb2,1.0153150705448304
+Heavy Atom Count,random_nested,3,wiener,0.5580682609874006
+Heavy Atom Count,random_nested,3,harary,1.2320421982918983
+Heavy Atom Count,random_nested,3,hyper_wiener,0.3903213248810942
+Heavy Atom Count,random_nested,3,eccentric_connectivity,0.2122603436992319
+Heavy Atom Count,random_nested,3,degree_distance,0.3085495243135222
+Heavy Atom Count,random_nested,3,gutman,1.1806504661563704
+Heavy Atom Count,random_nested,3,balaban_j,0.11495844825690368
+Heavy Atom Count,random_nested,4,zagreb1,0.1676357848867701
+Heavy Atom Count,random_nested,4,zagreb2,0.2043244661512448
+Heavy Atom Count,random_nested,4,randic,1.6163197387261288
+Heavy Atom Count,random_nested,4,abc,0.8781176446243342
+Heavy Atom Count,random_nested,4,ga,0.04039273588271755
+Heavy Atom Count,random_nested,4,harmonic,0.899855100145991
+Heavy Atom Count,random_nested,4,sum_connectivity,0.7299409414255786
+Heavy Atom Count,random_nested,4,forgotten,0.46141238672651796
+Heavy Atom Count,random_nested,4,hyper_zagreb,0.11970487566040985
+Heavy Atom Count,random_nested,4,sombor,0.35333736857521203
+Heavy Atom Count,random_nested,4,reduced_sombor,0.6996146538844821
+Heavy Atom Count,random_nested,4,neighbor_zagreb1,0.42803133060047555
+Heavy Atom Count,random_nested,4,neighbor_zagreb2,0.7267919368061729
+Heavy Atom Count,random_nested,4,wiener,0.35031831162435895
+Heavy Atom Count,random_nested,4,harary,0.9094314623872514
+Heavy Atom Count,random_nested,4,hyper_wiener,0.06475003746766109
+Heavy Atom Count,random_nested,4,eccentric_connectivity,0.1603278041395943
+Heavy Atom Count,random_nested,4,degree_distance,0.12807019576461984
+Heavy Atom Count,random_nested,4,gutman,0.8117057571606103
+Heavy Atom Count,random_nested,4,balaban_j,0.1824973847575834
+Heavy Atom Count,scaffold_nested,0,zagreb1,0.14097376529791555
+Heavy Atom Count,scaffold_nested,0,zagreb2,0.2270513412873365
+Heavy Atom Count,scaffold_nested,0,randic,2.0455865875240495
+Heavy Atom Count,scaffold_nested,0,abc,1.0409898960913835
+Heavy Atom Count,scaffold_nested,0,ga,0.001349641696284469
+Heavy Atom Count,scaffold_nested,0,harmonic,1.2047959259781078
+Heavy Atom Count,scaffold_nested,0,sum_connectivity,0.806182900852828
+Heavy Atom Count,scaffold_nested,0,forgotten,0.5072771956002351
+Heavy Atom Count,scaffold_nested,0,hyper_zagreb,0.0946983681112458
+Heavy Atom Count,scaffold_nested,0,sombor,0.44677791237757775
+Heavy Atom Count,scaffold_nested,0,reduced_sombor,0.7577453238101377
+Heavy Atom Count,scaffold_nested,0,neighbor_zagreb1,0.47107433679523386
+Heavy Atom Count,scaffold_nested,0,neighbor_zagreb2,0.5622390421783403
+Heavy Atom Count,scaffold_nested,0,wiener,0.5693303880949654
+Heavy Atom Count,scaffold_nested,0,harary,1.0304562169885734
+Heavy Atom Count,scaffold_nested,0,hyper_wiener,0.18426550219678148
+Heavy Atom Count,scaffold_nested,0,eccentric_connectivity,0.2728679588296181
+Heavy Atom Count,scaffold_nested,0,degree_distance,0.2603225734700175
+Heavy Atom Count,scaffold_nested,0,gutman,1.0701220959035092
+Heavy Atom Count,scaffold_nested,0,balaban_j,0.15942298306479072
+Heavy Atom Count,scaffold_nested,1,zagreb1,0.16369235629310827
+Heavy Atom Count,scaffold_nested,1,zagreb2,0.1492107367162335
+Heavy Atom Count,scaffold_nested,1,randic,1.2249284818021509
+Heavy Atom Count,scaffold_nested,1,abc,0.9040444761555146
+Heavy Atom Count,scaffold_nested,1,ga,0.08364918618495118
+Heavy Atom Count,scaffold_nested,1,harmonic,0.7064875080970289
+Heavy Atom Count,scaffold_nested,1,sum_connectivity,0.6717544326780505
+Heavy Atom Count,scaffold_nested,1,forgotten,0.38626815748285964
+Heavy Atom Count,scaffold_nested,1,hyper_zagreb,0.0749814157987037
+Heavy Atom Count,scaffold_nested,1,sombor,0.39032649785776613
+Heavy Atom Count,scaffold_nested,1,reduced_sombor,0.5848598372607197
+Heavy Atom Count,scaffold_nested,1,neighbor_zagreb1,0.4574016940376399
+Heavy Atom Count,scaffold_nested,1,neighbor_zagreb2,0.6063294943115505
+Heavy Atom Count,scaffold_nested,1,wiener,0.6723388188180348
+Heavy Atom Count,scaffold_nested,1,harary,1.0356318776089
+Heavy Atom Count,scaffold_nested,1,hyper_wiener,0.14945941356552878
+Heavy Atom Count,scaffold_nested,1,eccentric_connectivity,0.18712740227950828
+Heavy Atom Count,scaffold_nested,1,degree_distance,0.14976473602276913
+Heavy Atom Count,scaffold_nested,1,gutman,1.1914953361272287
+Heavy Atom Count,scaffold_nested,1,balaban_j,0.1105270610012373
+Heavy Atom Count,scaffold_nested,2,zagreb1,0.27331749426683455
+Heavy Atom Count,scaffold_nested,2,zagreb2,0.1304037240970366
+Heavy Atom Count,scaffold_nested,2,randic,2.255679562166119
+Heavy Atom Count,scaffold_nested,2,abc,1.1483595607833348
+Heavy Atom Count,scaffold_nested,2,ga,0.11453783594276876
+Heavy Atom Count,scaffold_nested,2,harmonic,1.460469359686778
+Heavy Atom Count,scaffold_nested,2,sum_connectivity,1.012947222373015
+Heavy Atom Count,scaffold_nested,2,forgotten,0.7169835282710795
+Heavy Atom Count,scaffold_nested,2,hyper_zagreb,0.2110811615040166
+Heavy Atom Count,scaffold_nested,2,sombor,0.4554152139864712
+Heavy Atom Count,scaffold_nested,2,reduced_sombor,0.8217002432289948
+Heavy Atom Count,scaffold_nested,2,neighbor_zagreb1,0.643568118505888
+Heavy Atom Count,scaffold_nested,2,neighbor_zagreb2,1.1258167964961945
+Heavy Atom Count,scaffold_nested,2,wiener,0.7266392589764686
+Heavy Atom Count,scaffold_nested,2,harary,1.5281452119752965
+Heavy Atom Count,scaffold_nested,2,hyper_wiener,0.4946092038353875
+Heavy Atom Count,scaffold_nested,2,eccentric_connectivity,0.17201654895387636
+Heavy Atom Count,scaffold_nested,2,degree_distance,0.27890475767147443
+Heavy Atom Count,scaffold_nested,2,gutman,1.2565425307878495
+Heavy Atom Count,scaffold_nested,2,balaban_j,0.14791503309809576
+Heavy Atom Count,scaffold_nested,3,zagreb1,0.28720818009720944
+Heavy Atom Count,scaffold_nested,3,zagreb2,0.06748828758782228
+Heavy Atom Count,scaffold_nested,3,randic,2.073824650813752
+Heavy Atom Count,scaffold_nested,3,abc,0.9848020073154548
+Heavy Atom Count,scaffold_nested,3,ga,0.10977802797508211
+Heavy Atom Count,scaffold_nested,3,harmonic,1.0338090455044284
+Heavy Atom Count,scaffold_nested,3,sum_connectivity,0.9627781464922807
+Heavy Atom Count,scaffold_nested,3,forgotten,0.3881736532424055
+Heavy Atom Count,scaffold_nested,3,hyper_zagreb,0.12043622472216127
+Heavy Atom Count,scaffold_nested,3,sombor,0.6243865210145625
+Heavy Atom Count,scaffold_nested,3,reduced_sombor,0.9605505355211441
+Heavy Atom Count,scaffold_nested,3,neighbor_zagreb1,0.48977100419942765
+Heavy Atom Count,scaffold_nested,3,neighbor_zagreb2,0.6216168927606827
+Heavy Atom Count,scaffold_nested,3,wiener,0.4149581934546106
+Heavy Atom Count,scaffold_nested,3,harary,1.1751847474999544
+Heavy Atom Count,scaffold_nested,3,hyper_wiener,0.0011244362693097532
+Heavy Atom Count,scaffold_nested,3,eccentric_connectivity,0.4363181959920442
+Heavy Atom Count,scaffold_nested,3,degree_distance,0.03469527254375009
+Heavy Atom Count,scaffold_nested,3,gutman,0.4280844608575906
+Heavy Atom Count,scaffold_nested,3,balaban_j,0.2322798239596507
+Heavy Atom Count,scaffold_nested,4,zagreb1,0.17413187822026485
+Heavy Atom Count,scaffold_nested,4,zagreb2,0.18595692486188237
+Heavy Atom Count,scaffold_nested,4,randic,1.8753064462867708
+Heavy Atom Count,scaffold_nested,4,abc,1.0314487238559107
+Heavy Atom Count,scaffold_nested,4,ga,0.08002739734871374
+Heavy Atom Count,scaffold_nested,4,harmonic,1.169755711952478
+Heavy Atom Count,scaffold_nested,4,sum_connectivity,0.8278600491158594
+Heavy Atom Count,scaffold_nested,4,forgotten,0.6224320973532345
+Heavy Atom Count,scaffold_nested,4,hyper_zagreb,0.13334306934055146
+Heavy Atom Count,scaffold_nested,4,sombor,0.40023743030702513
+Heavy Atom Count,scaffold_nested,4,reduced_sombor,0.7654593050418952
+Heavy Atom Count,scaffold_nested,4,neighbor_zagreb1,0.5953243671016106
+Heavy Atom Count,scaffold_nested,4,neighbor_zagreb2,0.9083053151015935
+Heavy Atom Count,scaffold_nested,4,wiener,0.49323082413950214
+Heavy Atom Count,scaffold_nested,4,harary,1.1498566882897492
+Heavy Atom Count,scaffold_nested,4,hyper_wiener,0.021732421310880663
+Heavy Atom Count,scaffold_nested,4,eccentric_connectivity,0.20603632707968847
+Heavy Atom Count,scaffold_nested,4,degree_distance,0.18801874737449664
+Heavy Atom Count,scaffold_nested,4,gutman,0.8620486774371117
+Heavy Atom Count,scaffold_nested,4,balaban_j,0.1835491151724446
+Enthalpy of vaporization,random_nested,0,zagreb1,7.8591114990482165
+Enthalpy of vaporization,random_nested,0,zagreb2,5.712081888885711
+Enthalpy of vaporization,random_nested,0,randic,29.898386727074172
+Enthalpy of vaporization,random_nested,0,abc,14.404345824643858
+Enthalpy of vaporization,random_nested,0,ga,14.564063322568671
+Enthalpy of vaporization,random_nested,0,harmonic,11.164734122502583
+Enthalpy of vaporization,random_nested,0,sum_connectivity,1.3542324654203326
+Enthalpy of vaporization,random_nested,0,forgotten,-0.076229176339106
+Enthalpy of vaporization,random_nested,0,hyper_zagreb,0.9076628840029723
+Enthalpy of vaporization,random_nested,0,sombor,6.581448848507597
+Enthalpy of vaporization,random_nested,0,reduced_sombor,0.583512596593847
+Enthalpy of vaporization,random_nested,0,neighbor_zagreb1,-0.09573742361659879
+Enthalpy of vaporization,random_nested,0,neighbor_zagreb2,0.7748070189582767
+Enthalpy of vaporization,random_nested,1,zagreb1,0.18685681145730762
+Enthalpy of vaporization,random_nested,1,zagreb2,0.5483783866447508
+Enthalpy of vaporization,random_nested,1,randic,1.9657603380515531
+Enthalpy of vaporization,random_nested,1,abc,0.343503900459153
+Enthalpy of vaporization,random_nested,1,ga,0.7931574689266316
+Enthalpy of vaporization,random_nested,1,harmonic,2.004784451687371
+Enthalpy of vaporization,random_nested,1,sum_connectivity,1.019561852726087
+Enthalpy of vaporization,random_nested,1,forgotten,-0.019107708950147816
+Enthalpy of vaporization,random_nested,1,hyper_zagreb,0.17981248181225168
+Enthalpy of vaporization,random_nested,1,sombor,0.15095131233841297
+Enthalpy of vaporization,random_nested,1,reduced_sombor,-0.0319372927785313
+Enthalpy of vaporization,random_nested,1,neighbor_zagreb1,0.174204942101389
+Enthalpy of vaporization,random_nested,1,neighbor_zagreb2,0.3990456765814713
+Enthalpy of vaporization,random_nested,2,zagreb1,0.24816992797858822
+Enthalpy of vaporization,random_nested,2,zagreb2,0.1696086487937066
+Enthalpy of vaporization,random_nested,2,randic,0.030098502183199472
+Enthalpy of vaporization,random_nested,2,abc,0.361612359402735
+Enthalpy of vaporization,random_nested,2,ga,0.14931793533007998
+Enthalpy of vaporization,random_nested,2,harmonic,1.2343092007349181
+Enthalpy of vaporization,random_nested,2,sum_connectivity,0.7257116800299578
+Enthalpy of vaporization,random_nested,2,forgotten,0.04430386084468729
+Enthalpy of vaporization,random_nested,2,hyper_zagreb,0.010386144721161372
+Enthalpy of vaporization,random_nested,2,sombor,0.10788932189061881
+Enthalpy of vaporization,random_nested,2,reduced_sombor,0.005200555703768472
+Enthalpy of vaporization,random_nested,2,neighbor_zagreb1,-0.028654494023866307
+Enthalpy of vaporization,random_nested,2,neighbor_zagreb2,-0.10069490855363199
+Enthalpy of vaporization,random_nested,3,zagreb1,0.07466218517064967
+Enthalpy of vaporization,random_nested,3,zagreb2,18.08265030543138
+Enthalpy of vaporization,random_nested,3,randic,20.941386277279296
+Enthalpy of vaporization,random_nested,3,abc,4.276732248027132
+Enthalpy of vaporization,random_nested,3,ga,2.0934735410301806
+Enthalpy of vaporization,random_nested,3,harmonic,20.385206644406793
+Enthalpy of vaporization,random_nested,3,sum_connectivity,7.472677549258276
+Enthalpy of vaporization,random_nested,3,forgotten,0.6389121244130351
+Enthalpy of vaporization,random_nested,3,hyper_zagreb,6.332438974374608
+Enthalpy of vaporization,random_nested,3,sombor,0.5680826448344881
+Enthalpy of vaporization,random_nested,3,reduced_sombor,0.46635291229158293
+Enthalpy of vaporization,random_nested,3,neighbor_zagreb1,8.272801313595226
+Enthalpy of vaporization,random_nested,3,neighbor_zagreb2,2.9993944867792424
+Enthalpy of vaporization,random_nested,3,wiener,0.012784287009115047
+Enthalpy of vaporization,random_nested,3,harary,29.961007954200976
+Enthalpy of vaporization,random_nested,3,hyper_wiener,42.49082648275771
+Enthalpy of vaporization,random_nested,3,eccentric_connectivity,0.7296912782140182
+Enthalpy of vaporization,random_nested,3,degree_distance,5.65248231851798
+Enthalpy of vaporization,random_nested,3,gutman,15.596054855544264
+Enthalpy of vaporization,random_nested,3,balaban_j,1.5823116728728988
+Enthalpy of vaporization,random_nested,4,zagreb1,-0.4071088047075751
+Enthalpy of vaporization,random_nested,4,zagreb2,-0.46137985657291514
+Enthalpy of vaporization,random_nested,4,randic,-0.43645488826325013
+Enthalpy of vaporization,random_nested,4,abc,-0.3842610602756936
+Enthalpy of vaporization,random_nested,4,ga,-0.39543437038652984
+Enthalpy of vaporization,random_nested,4,harmonic,-0.15752820232926013
+Enthalpy of vaporization,random_nested,4,sum_connectivity,-0.45912850870919275
+Enthalpy of vaporization,random_nested,4,forgotten,-0.10861625781920611
+Enthalpy of vaporization,random_nested,4,hyper_zagreb,-0.31332852406620015
+Enthalpy of vaporization,random_nested,4,sombor,-0.2999028215591265
+Enthalpy of vaporization,random_nested,4,reduced_sombor,-0.24200688632175868
+Enthalpy of vaporization,random_nested,4,neighbor_zagreb1,-0.27071916584327604
+Enthalpy of vaporization,random_nested,4,neighbor_zagreb2,-0.2689901045734976
+Enthalpy of vaporization,scaffold_nested,0,zagreb1,-0.3506551806660463
+Enthalpy of vaporization,scaffold_nested,0,zagreb2,-0.38273497904979054
+Enthalpy of vaporization,scaffold_nested,0,randic,-0.7321469182437443
+Enthalpy of vaporization,scaffold_nested,0,abc,-0.5350853906790306
+Enthalpy of vaporization,scaffold_nested,0,ga,-0.5575308374720848
+Enthalpy of vaporization,scaffold_nested,0,harmonic,-1.03836317817209
+Enthalpy of vaporization,scaffold_nested,0,sum_connectivity,-0.6572979222096395
+Enthalpy of vaporization,scaffold_nested,0,forgotten,-0.5222070907336223
+Enthalpy of vaporization,scaffold_nested,0,hyper_zagreb,-0.24540317557225286
+Enthalpy of vaporization,scaffold_nested,0,sombor,-0.5855044844967395
+Enthalpy of vaporization,scaffold_nested,0,reduced_sombor,-0.5444959835847623
+Enthalpy of vaporization,scaffold_nested,0,neighbor_zagreb1,-0.11127413864914501
+Enthalpy of vaporization,scaffold_nested,0,neighbor_zagreb2,0.003774501067100644
+Enthalpy of vaporization,scaffold_nested,1,zagreb1,15.021844268802909
+Enthalpy of vaporization,scaffold_nested,1,zagreb2,1.529351006162125
+Enthalpy of vaporization,scaffold_nested,1,randic,19.593123532054495
+Enthalpy of vaporization,scaffold_nested,1,abc,22.7131097287448
+Enthalpy of vaporization,scaffold_nested,1,ga,17.310214813699723
+Enthalpy of vaporization,scaffold_nested,1,harmonic,12.56543178866372
+Enthalpy of vaporization,scaffold_nested,1,sum_connectivity,-0.13771476273105243
+Enthalpy of vaporization,scaffold_nested,1,forgotten,1.197239684263484
+Enthalpy of vaporization,scaffold_nested,1,hyper_zagreb,2.280999905771625
+Enthalpy of vaporization,scaffold_nested,1,sombor,11.98419069272405
+Enthalpy of vaporization,scaffold_nested,1,reduced_sombor,0.17329098444743032
+Enthalpy of vaporization,scaffold_nested,1,neighbor_zagreb1,-0.20920236854195462
+Enthalpy of vaporization,scaffold_nested,1,neighbor_zagreb2,1.2160380173963785
+Enthalpy of vaporization,scaffold_nested,2,zagreb1,11.696507249051153
+Enthalpy of vaporization,scaffold_nested,2,zagreb2,13.200700619594619
+Enthalpy of vaporization,scaffold_nested,2,randic,33.41911855445998
+Enthalpy of vaporization,scaffold_nested,2,abc,11.833065928134731
+Enthalpy of vaporization,scaffold_nested,2,ga,21.648846959419526
+Enthalpy of vaporization,scaffold_nested,2,harmonic,6.641009818031338
+Enthalpy of vaporization,scaffold_nested,2,sum_connectivity,2.1549156391357265
+Enthalpy of vaporization,scaffold_nested,2,forgotten,12.413449958743373
+Enthalpy of vaporization,scaffold_nested,2,hyper_zagreb,-0.17573416810949283
+Enthalpy of vaporization,scaffold_nested,2,sombor,8.058952098909913
+Enthalpy of vaporization,scaffold_nested,2,reduced_sombor,4.686009012356638
+Enthalpy of vaporization,scaffold_nested,2,neighbor_zagreb1,1.3957665468509752
+Enthalpy of vaporization,scaffold_nested,2,neighbor_zagreb2,3.900212955583119
+Enthalpy of vaporization,scaffold_nested,3,zagreb1,0.02214888577832852
+Enthalpy of vaporization,scaffold_nested,3,zagreb2,0.8773602698824228
+Enthalpy of vaporization,scaffold_nested,3,randic,0.5488479874671384
+Enthalpy of vaporization,scaffold_nested,3,abc,-0.1939745106420979
+Enthalpy of vaporization,scaffold_nested,3,ga,0.35977569543742727
+Enthalpy of vaporization,scaffold_nested,3,harmonic,0.5355829686046469
+Enthalpy of vaporization,scaffold_nested,3,sum_connectivity,0.3690428277741667
+Enthalpy of vaporization,scaffold_nested,3,forgotten,-0.16660243093217203
+Enthalpy of vaporization,scaffold_nested,3,hyper_zagreb,0.2065130600487283
+Enthalpy of vaporization,scaffold_nested,3,sombor,-0.15833577753355677
+Enthalpy of vaporization,scaffold_nested,3,reduced_sombor,-0.3004016387848349
+Enthalpy of vaporization,scaffold_nested,3,neighbor_zagreb1,0.606499580295867
+Enthalpy of vaporization,scaffold_nested,3,neighbor_zagreb2,0.9933370183516679
+Enthalpy of vaporization,scaffold_nested,3,wiener,1.0464580605771137
+Enthalpy of vaporization,scaffold_nested,3,harary,0.5464731387666589
+Enthalpy of vaporization,scaffold_nested,3,hyper_wiener,0.7537256535192214
+Enthalpy of vaporization,scaffold_nested,3,eccentric_connectivity,0.9121551576025123
+Enthalpy of vaporization,scaffold_nested,3,degree_distance,0.7382810363648737
+Enthalpy of vaporization,scaffold_nested,3,gutman,0.4147958967086346
+Enthalpy of vaporization,scaffold_nested,3,balaban_j,-0.6154779282452232
+Enthalpy of vaporization,scaffold_nested,4,zagreb1,0.3419253497893401
+Enthalpy of vaporization,scaffold_nested,4,zagreb2,0.03301372030393388
+Enthalpy of vaporization,scaffold_nested,4,randic,1.2392928161012908
+Enthalpy of vaporization,scaffold_nested,4,abc,0.29060971260103907
+Enthalpy of vaporization,scaffold_nested,4,ga,0.6766783568684183
+Enthalpy of vaporization,scaffold_nested,4,harmonic,1.0487022899710687
+Enthalpy of vaporization,scaffold_nested,4,sum_connectivity,0.6900544712476634
+Enthalpy of vaporization,scaffold_nested,4,forgotten,-0.01843564229904615
+Enthalpy of vaporization,scaffold_nested,4,hyper_zagreb,0.1654153336609024
+Enthalpy of vaporization,scaffold_nested,4,sombor,0.10745958599965881
+Enthalpy of vaporization,scaffold_nested,4,reduced_sombor,-0.06062594913799444
+Enthalpy of vaporization,scaffold_nested,4,neighbor_zagreb1,0.09956333356402744
+Enthalpy of vaporization,scaffold_nested,4,neighbor_zagreb2,0.27066913606258625
+Boiling Point,random_nested,0,zagreb1,26.282761981107576
+Boiling Point,random_nested,0,zagreb2,29.12202353022991
+Boiling Point,random_nested,0,randic,103.71589611482982
+Boiling Point,random_nested,0,abc,68.60642579835627
+Boiling Point,random_nested,0,ga,41.00880483787537
+Boiling Point,random_nested,0,harmonic,47.17974799537676
+Boiling Point,random_nested,0,sum_connectivity,-0.4032491766686562
+Boiling Point,random_nested,0,forgotten,-0.9599767561164739
+Boiling Point,random_nested,0,hyper_zagreb,0.7660985285814569
+Boiling Point,random_nested,0,sombor,22.334442086777255
+Boiling Point,random_nested,0,reduced_sombor,-0.5341046998143767
+Boiling Point,random_nested,0,neighbor_zagreb1,-0.039272036779533434
+Boiling Point,random_nested,0,neighbor_zagreb2,0.3860622747391432
+Boiling Point,random_nested,1,zagreb1,49.9766210096815
+Boiling Point,random_nested,1,zagreb2,77.66887312541658
+Boiling Point,random_nested,1,randic,198.9685457702273
+Boiling Point,random_nested,1,abc,111.96305475751042
+Boiling Point,random_nested,1,ga,77.26741420085196
+Boiling Point,random_nested,1,harmonic,105.91614044855203
+Boiling Point,random_nested,1,sum_connectivity,1.0425421771108674
+Boiling Point,random_nested,1,forgotten,4.05087268103689
+Boiling Point,random_nested,1,hyper_zagreb,29.813742417707253
+Boiling Point,random_nested,1,sombor,38.82198944895511
+Boiling Point,random_nested,1,reduced_sombor,0.560965711515135
+Boiling Point,random_nested,1,neighbor_zagreb1,3.9960442542425367
+Boiling Point,random_nested,1,neighbor_zagreb2,4.814572688690194
+Boiling Point,random_nested,2,zagreb1,3.451836379357738
+Boiling Point,random_nested,2,zagreb2,2.238776772270316
+Boiling Point,random_nested,2,randic,0.9408231216407316
+Boiling Point,random_nested,2,abc,4.206718069558784
+Boiling Point,random_nested,2,ga,2.1672760159533793
+Boiling Point,random_nested,2,harmonic,8.159412681837775
+Boiling Point,random_nested,2,sum_connectivity,5.687695581613189
+Boiling Point,random_nested,2,forgotten,0.9757802918417525
+Boiling Point,random_nested,2,hyper_zagreb,0.9228903833861921
+Boiling Point,random_nested,2,sombor,1.9767118138134918
+Boiling Point,random_nested,2,reduced_sombor,1.201865735490702
+Boiling Point,random_nested,2,neighbor_zagreb1,0.599852713329085
+Boiling Point,random_nested,2,neighbor_zagreb2,-0.0019271687927442827
+Boiling Point,random_nested,3,zagreb1,0.03803568817455556
+Boiling Point,random_nested,3,zagreb2,124.78448341474859
+Boiling Point,random_nested,3,randic,113.24636105902717
+Boiling Point,random_nested,3,abc,23.059338590342556
+Boiling Point,random_nested,3,ga,17.71776886560655
+Boiling Point,random_nested,3,harmonic,105.61970568812879
+Boiling Point,random_nested,3,sum_connectivity,39.10600016376277
+Boiling Point,random_nested,3,forgotten,6.234123511485947
+Boiling Point,random_nested,3,hyper_zagreb,45.17479573866814
+Boiling Point,random_nested,3,sombor,0.49844180062094523
+Boiling Point,random_nested,3,reduced_sombor,-0.6013063913650043
+Boiling Point,random_nested,3,neighbor_zagreb1,13.642368000942326
+Boiling Point,random_nested,3,neighbor_zagreb2,3.1159992352645944
+Boiling Point,random_nested,3,wiener,14.735025404113106
+Boiling Point,random_nested,3,harary,125.94355254037501
+Boiling Point,random_nested,3,hyper_wiener,115.22818201115759
+Boiling Point,random_nested,3,eccentric_connectivity,2.788409305137847
+Boiling Point,random_nested,3,degree_distance,18.623161017836416
+Boiling Point,random_nested,3,gutman,12.585119778825883
+Boiling Point,random_nested,3,balaban_j,6.728932704471532
+Boiling Point,random_nested,4,zagreb1,-3.523804060883216
+Boiling Point,random_nested,4,zagreb2,-3.380315842919284
+Boiling Point,random_nested,4,randic,-3.5953251664863854
+Boiling Point,random_nested,4,abc,-3.16279123326701
+Boiling Point,random_nested,4,ga,-2.4870602598193114
+Boiling Point,random_nested,4,harmonic,-3.0667826303416854
+Boiling Point,random_nested,4,sum_connectivity,-1.8513735572115202
+Boiling Point,random_nested,4,forgotten,-1.3015326735835324
+Boiling Point,random_nested,4,hyper_zagreb,-3.123186486649531
+Boiling Point,random_nested,4,sombor,-2.758026690497263
+Boiling Point,random_nested,4,reduced_sombor,-2.6420578369975436
+Boiling Point,random_nested,4,neighbor_zagreb1,-2.0820621422524312
+Boiling Point,random_nested,4,neighbor_zagreb2,-1.889917442452738
+Boiling Point,scaffold_nested,0,zagreb1,-2.621434998406812
+Boiling Point,scaffold_nested,0,zagreb2,-2.806557568279442
+Boiling Point,scaffold_nested,0,randic,-1.8019724849221403
+Boiling Point,scaffold_nested,0,abc,-2.8330244023202376
+Boiling Point,scaffold_nested,0,ga,-3.8440210073331746
+Boiling Point,scaffold_nested,0,harmonic,-4.393553651473013
+Boiling Point,scaffold_nested,0,sum_connectivity,-2.868203606002478
+Boiling Point,scaffold_nested,0,forgotten,-3.044405040036987
+Boiling Point,scaffold_nested,0,hyper_zagreb,-1.663021001377318
+Boiling Point,scaffold_nested,0,sombor,-3.5084872685796498
+Boiling Point,scaffold_nested,0,reduced_sombor,-3.013574579193654
+Boiling Point,scaffold_nested,0,neighbor_zagreb1,-1.0602409280515785
+Boiling Point,scaffold_nested,0,neighbor_zagreb2,-0.22541844006691605
+Boiling Point,scaffold_nested,1,zagreb1,48.69239346861015
+Boiling Point,scaffold_nested,1,zagreb2,25.482346165277427
+Boiling Point,scaffold_nested,1,randic,66.97079449538717
+Boiling Point,scaffold_nested,1,abc,114.10481793332151
+Boiling Point,scaffold_nested,1,ga,50.36740401779646
+Boiling Point,scaffold_nested,1,harmonic,42.016782638656125
+Boiling Point,scaffold_nested,1,sum_connectivity,-4.185517695246695
+Boiling Point,scaffold_nested,1,forgotten,-6.41005880135526
+Boiling Point,scaffold_nested,1,hyper_zagreb,2.9482222002356613
+Boiling Point,scaffold_nested,1,sombor,47.08602467996539
+Boiling Point,scaffold_nested,1,reduced_sombor,-0.09972811680987945
+Boiling Point,scaffold_nested,1,neighbor_zagreb1,-4.464780692189252
+Boiling Point,scaffold_nested,1,neighbor_zagreb2,-3.6571583401060623
+Boiling Point,scaffold_nested,2,zagreb1,27.31615168776299
+Boiling Point,scaffold_nested,2,zagreb2,100.01879429014281
+Boiling Point,scaffold_nested,2,randic,120.75601720738305
+Boiling Point,scaffold_nested,2,abc,74.1795822816397
+Boiling Point,scaffold_nested,2,ga,53.747130305465134
+Boiling Point,scaffold_nested,2,harmonic,37.3289356516939
+Boiling Point,scaffold_nested,2,sum_connectivity,0.22096792565526613
+Boiling Point,scaffold_nested,2,forgotten,54.82809944837685
+Boiling Point,scaffold_nested,2,hyper_zagreb,0.8273374968533247
+Boiling Point,scaffold_nested,2,sombor,27.470917884415684
+Boiling Point,scaffold_nested,2,reduced_sombor,13.294897139220359
+Boiling Point,scaffold_nested,2,neighbor_zagreb1,4.401304813722095
+Boiling Point,scaffold_nested,2,neighbor_zagreb2,0.8014016657749636
+Boiling Point,scaffold_nested,3,wiener,5.735396265721727
+Boiling Point,scaffold_nested,3,harary,32.646121353218284
+Boiling Point,scaffold_nested,3,hyper_wiener,0.8668828933758419
+Boiling Point,scaffold_nested,3,eccentric_connectivity,7.54106072710452
+Boiling Point,scaffold_nested,3,degree_distance,6.647259623842524
+Boiling Point,scaffold_nested,3,gutman,3.5740350172117274
+Boiling Point,scaffold_nested,3,balaban_j,-3.202311694212264
+Boiling Point,scaffold_nested,4,zagreb1,4.079576861961137
+Boiling Point,scaffold_nested,4,zagreb2,0.8886542712323902
+Boiling Point,scaffold_nested,4,randic,9.096702873926906
+Boiling Point,scaffold_nested,4,abc,3.4242074311140724
+Boiling Point,scaffold_nested,4,ga,3.836162277096939
+Boiling Point,scaffold_nested,4,harmonic,8.1473766744126
+Boiling Point,scaffold_nested,4,sum_connectivity,5.538555481741122
+Boiling Point,scaffold_nested,4,forgotten,0.3638377415093217
+Boiling Point,scaffold_nested,4,hyper_zagreb,1.574376837529961
+Boiling Point,scaffold_nested,4,sombor,0.95116926647175
+Boiling Point,scaffold_nested,4,reduced_sombor,0.6764822958826784
+Boiling Point,scaffold_nested,4,neighbor_zagreb1,0.5700037410256613
+Boiling Point,scaffold_nested,4,neighbor_zagreb2,1.589203692723089
+Flash Point,random_nested,0,zagreb1,14.54787554334511
+Flash Point,random_nested,0,zagreb2,18.898423381330677
+Flash Point,random_nested,0,randic,57.292617804986016
+Flash Point,random_nested,0,abc,36.587636860108454
+Flash Point,random_nested,0,ga,22.31000105190478
+Flash Point,random_nested,0,harmonic,23.964078597590696
+Flash Point,random_nested,0,sum_connectivity,-0.20971753393771025
+Flash Point,random_nested,0,forgotten,1.7851074901221096
+Flash Point,random_nested,0,hyper_zagreb,-0.7844258433285922
+Flash Point,random_nested,0,sombor,13.13198300124527
+Flash Point,random_nested,0,reduced_sombor,-0.2952547200409647
+Flash Point,random_nested,0,neighbor_zagreb1,0.06021203563907136
+Flash Point,random_nested,0,neighbor_zagreb2,0.004095169781079733
+Flash Point,random_nested,1,zagreb1,22.25247509325659
+Flash Point,random_nested,1,zagreb2,60.02682692884518
+Flash Point,random_nested,1,randic,119.12773768316313
+Flash Point,random_nested,1,abc,54.74046592124138
+Flash Point,random_nested,1,ga,47.73976279175829
+Flash Point,random_nested,1,harmonic,47.8049072431347
+Flash Point,random_nested,1,sum_connectivity,0.8078848950436381
+Flash Point,random_nested,1,forgotten,10.247293600540747
+Flash Point,random_nested,1,hyper_zagreb,15.15728686345929
+Flash Point,random_nested,1,sombor,19.28871850192537
+Flash Point,random_nested,1,reduced_sombor,3.7121346182947654
+Flash Point,random_nested,1,neighbor_zagreb1,5.649255943906247
+Flash Point,random_nested,1,neighbor_zagreb2,2.803078339675036
+Flash Point,random_nested,2,zagreb1,1.9440510620038496
+Flash Point,random_nested,2,zagreb2,1.6622063926271964
+Flash Point,random_nested,2,randic,0.46008498580030305
+Flash Point,random_nested,2,abc,1.9595908306611478
+Flash Point,random_nested,2,ga,0.9723306686192231
+Flash Point,random_nested,2,harmonic,3.716570821761445
+Flash Point,random_nested,2,sum_connectivity,2.592573863978649
+Flash Point,random_nested,2,forgotten,0.7893523070738553
+Flash Point,random_nested,2,hyper_zagreb,0.7063568687336911
+Flash Point,random_nested,2,sombor,1.121912011575128
+Flash Point,random_nested,2,reduced_sombor,0.867847389704103
+Flash Point,random_nested,2,neighbor_zagreb1,0.6403684070224059
+Flash Point,random_nested,2,neighbor_zagreb2,-0.00324945962009906
+Flash Point,random_nested,3,zagreb1,0.6339201227983942
+Flash Point,random_nested,3,zagreb2,1.3377123180833963
+Flash Point,random_nested,3,randic,5.031056421272503
+Flash Point,random_nested,3,abc,2.4143375672963714
+Flash Point,random_nested,3,ga,3.8220493613879456
+Flash Point,random_nested,3,harmonic,3.751668435030465
+Flash Point,random_nested,3,sum_connectivity,3.3064674773345595
+Flash Point,random_nested,3,forgotten,-0.028636321228599115
+Flash Point,random_nested,3,hyper_zagreb,0.4230211990900884
+Flash Point,random_nested,3,sombor,1.0268994386806347
+Flash Point,random_nested,3,reduced_sombor,0.011262912748271958
+Flash Point,random_nested,3,neighbor_zagreb1,1.4722330066343823
+Flash Point,random_nested,3,neighbor_zagreb2,0.8987348923297069
+Flash Point,random_nested,3,wiener,-0.6037517317413226
+Flash Point,random_nested,3,harary,1.696245237979403
+Flash Point,random_nested,3,hyper_wiener,-1.583487362191935
+Flash Point,random_nested,3,eccentric_connectivity,0.2506457098015318
+Flash Point,random_nested,3,degree_distance,-0.5880362122678342
+Flash Point,random_nested,3,gutman,-0.7512544060924533
+Flash Point,random_nested,3,balaban_j,0.018864398003874783
+Flash Point,random_nested,4,zagreb1,-2.235232203936694
+Flash Point,random_nested,4,zagreb2,-2.568963893064466
+Flash Point,random_nested,4,randic,-2.227832767333753
+Flash Point,random_nested,4,abc,-2.0023940531771283
+Flash Point,random_nested,4,ga,-1.5515817624485257
+Flash Point,random_nested,4,harmonic,-1.8638993305800298
+Flash Point,random_nested,4,sum_connectivity,-1.312469959436242
+Flash Point,random_nested,4,forgotten,-1.2482289826271398
+Flash Point,random_nested,4,hyper_zagreb,-2.0463684347764834
+Flash Point,random_nested,4,sombor,-1.6585006466867895
+Flash Point,random_nested,4,reduced_sombor,-1.7866707067903675
+Flash Point,random_nested,4,neighbor_zagreb1,-1.707251330270467
+Flash Point,random_nested,4,neighbor_zagreb2,-1.448071833564755
+Flash Point,scaffold_nested,0,zagreb1,-1.2508081149828754
+Flash Point,scaffold_nested,0,zagreb2,-1.354844895528133
+Flash Point,scaffold_nested,0,randic,-0.6380112424494314
+Flash Point,scaffold_nested,0,abc,-1.2686702235738714
+Flash Point,scaffold_nested,0,ga,-1.1221046928375173
+Flash Point,scaffold_nested,0,harmonic,-1.670949960008444
+Flash Point,scaffold_nested,0,sum_connectivity,-1.0765069357180095
+Flash Point,scaffold_nested,0,forgotten,-1.596871416959543
+Flash Point,scaffold_nested,0,hyper_zagreb,-0.8569295882826957
+Flash Point,scaffold_nested,0,sombor,-1.697914925048019
+Flash Point,scaffold_nested,0,reduced_sombor,-1.932754620976219
+Flash Point,scaffold_nested,0,neighbor_zagreb1,-0.9624481452425542
+Flash Point,scaffold_nested,0,neighbor_zagreb2,-0.7343049986167266
+Flash Point,scaffold_nested,1,zagreb1,-2.552984542989561
+Flash Point,scaffold_nested,1,zagreb2,-2.0289789950765744
+Flash Point,scaffold_nested,1,randic,-1.186570652843254
+Flash Point,scaffold_nested,1,abc,-1.748914846492339
+Flash Point,scaffold_nested,1,ga,-2.5740386967687128
+Flash Point,scaffold_nested,1,harmonic,-1.7525244480951847
+Flash Point,scaffold_nested,1,sum_connectivity,-4.018161309655854
+Flash Point,scaffold_nested,1,forgotten,-1.1452562802351238
+Flash Point,scaffold_nested,1,hyper_zagreb,-2.4194884485850907
+Flash Point,scaffold_nested,1,sombor,-2.2853981274779485
+Flash Point,scaffold_nested,1,reduced_sombor,-1.3033415769250474
+Flash Point,scaffold_nested,1,neighbor_zagreb1,-2.534694099693836
+Flash Point,scaffold_nested,1,neighbor_zagreb2,-2.0268480619870615
+Flash Point,scaffold_nested,2,zagreb1,0.5469983839900984
+Flash Point,scaffold_nested,2,zagreb2,1.2272100853688108
+Flash Point,scaffold_nested,2,randic,1.9444035131008661
+Flash Point,scaffold_nested,2,abc,-0.26518914260422194
+Flash Point,scaffold_nested,2,ga,2.227902283665705
+Flash Point,scaffold_nested,2,harmonic,3.0146866442922176
+Flash Point,scaffold_nested,2,sum_connectivity,2.8790872144923845
+Flash Point,scaffold_nested,2,forgotten,-0.282526463168076
+Flash Point,scaffold_nested,2,hyper_zagreb,-0.11995333359098836
+Flash Point,scaffold_nested,2,sombor,0.09300018295742944
+Flash Point,scaffold_nested,2,reduced_sombor,0.0471118688718164
+Flash Point,scaffold_nested,2,neighbor_zagreb1,0.30097322541638505
+Flash Point,scaffold_nested,2,neighbor_zagreb2,0.8044451900316169
+Flash Point,scaffold_nested,3,wiener,3.593600733204508
+Flash Point,scaffold_nested,3,harary,21.957052198852892
+Flash Point,scaffold_nested,3,hyper_wiener,0.04821739606110498
+Flash Point,scaffold_nested,3,eccentric_connectivity,2.5852320791873495
+Flash Point,scaffold_nested,3,degree_distance,4.428287244999514
+Flash Point,scaffold_nested,3,gutman,2.9620758193820125
+Flash Point,scaffold_nested,3,balaban_j,-2.56527378116039
+Flash Point,scaffold_nested,4,zagreb1,2.254772333015398
+Flash Point,scaffold_nested,4,zagreb2,0.6432588968106181
+Flash Point,scaffold_nested,4,randic,4.075749646540129
+Flash Point,scaffold_nested,4,abc,1.4825558368941998
+Flash Point,scaffold_nested,4,ga,1.7789822969929916
+Flash Point,scaffold_nested,4,harmonic,3.472425074760744
+Flash Point,scaffold_nested,4,sum_connectivity,2.568292271413113
+Flash Point,scaffold_nested,4,forgotten,0.18455015361052957
+Flash Point,scaffold_nested,4,hyper_zagreb,1.1598137050626143
+Flash Point,scaffold_nested,4,sombor,0.45465864647521814
+Flash Point,scaffold_nested,4,reduced_sombor,0.5014853467900664
+Flash Point,scaffold_nested,4,neighbor_zagreb1,0.5528539440444504
+Flash Point,scaffold_nested,4,neighbor_zagreb2,1.7030035930119687
+Molar refractivity,random_nested,0,zagreb1,-0.1449245135300968
+Molar refractivity,random_nested,0,zagreb2,2.370037967516997
+Molar refractivity,random_nested,0,randic,3.515908435873167
+Molar refractivity,random_nested,0,abc,4.567392417166738
+Molar refractivity,random_nested,0,ga,1.8977702052934664
+Molar refractivity,random_nested,0,harmonic,2.874932609477915
+Molar refractivity,random_nested,0,sum_connectivity,2.764904613415541
+Molar refractivity,random_nested,0,forgotten,1.788628385309212
+Molar refractivity,random_nested,0,hyper_zagreb,2.4672093288203034
+Molar refractivity,random_nested,0,sombor,-0.040439695019219624
+Molar refractivity,random_nested,0,reduced_sombor,0.9577537863685206
+Molar refractivity,random_nested,0,neighbor_zagreb1,1.6150158990596915
+Molar refractivity,random_nested,0,neighbor_zagreb2,2.089227388753036
+Molar refractivity,random_nested,0,wiener,5.980499699398871
+Molar refractivity,random_nested,0,harary,9.052160932913043
+Molar refractivity,random_nested,0,hyper_wiener,14.105528923435406
+Molar refractivity,random_nested,0,eccentric_connectivity,10.805695112312852
+Molar refractivity,random_nested,0,degree_distance,1.6669090101337052
+Molar refractivity,random_nested,0,gutman,12.496615230897628
+Molar refractivity,random_nested,0,balaban_j,0.01860537989551405
+Molar refractivity,random_nested,1,zagreb1,0.003137745591814767
+Molar refractivity,random_nested,1,zagreb2,4.608886773228123
+Molar refractivity,random_nested,1,randic,2.2130868258479346
+Molar refractivity,random_nested,1,abc,5.165884935379346
+Molar refractivity,random_nested,1,ga,5.300664050577993
+Molar refractivity,random_nested,1,harmonic,4.321887268775383
+Molar refractivity,random_nested,1,sum_connectivity,4.205296172458131
+Molar refractivity,random_nested,1,forgotten,6.124082783042121
+Molar refractivity,random_nested,1,hyper_zagreb,6.555563297544839
+Molar refractivity,random_nested,1,sombor,0.20408409532753016
+Molar refractivity,random_nested,1,reduced_sombor,3.6992097671627375
+Molar refractivity,random_nested,1,neighbor_zagreb1,1.4992991441282408
+Molar refractivity,random_nested,1,neighbor_zagreb2,3.642990622482037
+Molar refractivity,random_nested,1,wiener,6.438615340935463
+Molar refractivity,random_nested,1,harary,7.346782561509711
+Molar refractivity,random_nested,1,hyper_wiener,13.148932807788384
+Molar refractivity,random_nested,1,eccentric_connectivity,7.906030044707404
+Molar refractivity,random_nested,1,degree_distance,0.9571552944014374
+Molar refractivity,random_nested,1,gutman,11.604578094437507
+Molar refractivity,random_nested,1,balaban_j,-0.043407689887866675
+Molar refractivity,random_nested,2,zagreb1,0.16828997581337699
+Molar refractivity,random_nested,2,zagreb2,7.4260260857096725
+Molar refractivity,random_nested,2,randic,2.374959712664264
+Molar refractivity,random_nested,2,abc,4.566623479447007
+Molar refractivity,random_nested,2,ga,3.1791779666983073
+Molar refractivity,random_nested,2,harmonic,5.589143504013076
+Molar refractivity,random_nested,2,sum_connectivity,5.51740199552219
+Molar refractivity,random_nested,2,forgotten,3.577571506532255
+Molar refractivity,random_nested,2,hyper_zagreb,4.945087453014486
+Molar refractivity,random_nested,2,sombor,0.25974364333857114
+Molar refractivity,random_nested,2,reduced_sombor,3.0112353533143605
+Molar refractivity,random_nested,2,neighbor_zagreb1,2.930306437258489
+Molar refractivity,random_nested,2,neighbor_zagreb2,3.2977923395351967
+Molar refractivity,random_nested,2,wiener,3.5129205235160184
+Molar refractivity,random_nested,2,harary,6.693802482918294
+Molar refractivity,random_nested,2,hyper_wiener,2.0202279128696388
+Molar refractivity,random_nested,2,eccentric_connectivity,0.6181300952417306
+Molar refractivity,random_nested,2,degree_distance,-0.015795517608217756
+Molar refractivity,random_nested,2,gutman,5.62909492078412
+Molar refractivity,random_nested,2,balaban_j,0.42335187371707317
+Molar refractivity,random_nested,3,zagreb1,-0.08937417029854408
+Molar refractivity,random_nested,3,zagreb2,1.0289467215516692
+Molar refractivity,random_nested,3,randic,-0.26589088536905336
+Molar refractivity,random_nested,3,abc,0.34856077899324306
+Molar refractivity,random_nested,3,ga,4.603380478333808
+Molar refractivity,random_nested,3,harmonic,2.5181981825128648
+Molar refractivity,random_nested,3,sum_connectivity,3.1805516919148316
+Molar refractivity,random_nested,3,forgotten,4.635504138468339
+Molar refractivity,random_nested,3,hyper_zagreb,3.6261349160729837
+Molar refractivity,random_nested,3,sombor,0.1161478359956039
+Molar refractivity,random_nested,3,reduced_sombor,5.365586277308493
+Molar refractivity,random_nested,3,neighbor_zagreb1,2.8033326379660677
+Molar refractivity,random_nested,3,neighbor_zagreb2,0.2190258920908903
+Molar refractivity,random_nested,3,wiener,2.072769936391964
+Molar refractivity,random_nested,3,harary,0.48530858360836077
+Molar refractivity,random_nested,3,hyper_wiener,6.466661209296544
+Molar refractivity,random_nested,3,eccentric_connectivity,2.8651401472181566
+Molar refractivity,random_nested,3,degree_distance,-0.7581939957295862
+Molar refractivity,random_nested,3,gutman,2.638689245397241
+Molar refractivity,random_nested,3,balaban_j,-0.020266732785825782
+Molar refractivity,random_nested,4,zagreb1,0.7743930210427048
+Molar refractivity,random_nested,4,zagreb2,1.3052069454910984
+Molar refractivity,random_nested,4,randic,0.3242798770581096
+Molar refractivity,random_nested,4,abc,5.282545128274058
+Molar refractivity,random_nested,4,ga,7.40416448182812
+Molar refractivity,random_nested,4,harmonic,3.3242107692060388
+Molar refractivity,random_nested,4,sum_connectivity,5.9358353647171835
+Molar refractivity,random_nested,4,forgotten,4.4425091132497965
+Molar refractivity,random_nested,4,hyper_zagreb,2.8760610145690193
+Molar refractivity,random_nested,4,sombor,0.038452970889686
+Molar refractivity,random_nested,4,reduced_sombor,4.24060975926272
+Molar refractivity,random_nested,4,neighbor_zagreb1,1.208466571413564
+Molar refractivity,random_nested,4,neighbor_zagreb2,5.6724653292809615
+Molar refractivity,scaffold_nested,0,zagreb1,0.47791181485691414
+Molar refractivity,scaffold_nested,0,zagreb2,0.11927133824966844
+Molar refractivity,scaffold_nested,0,randic,1.5116564071908567
+Molar refractivity,scaffold_nested,0,abc,0.7978406790724533
+Molar refractivity,scaffold_nested,0,ga,1.0088861281473767
+Molar refractivity,scaffold_nested,0,harmonic,1.4598534135156727
+Molar refractivity,scaffold_nested,0,sum_connectivity,0.9247379558890518
+Molar refractivity,scaffold_nested,0,forgotten,0.0050126051331618625
+Molar refractivity,scaffold_nested,0,hyper_zagreb,0.04962093540611594
+Molar refractivity,scaffold_nested,0,sombor,0.1653728207642949
+Molar refractivity,scaffold_nested,0,reduced_sombor,0.053692559522584025
+Molar refractivity,scaffold_nested,0,neighbor_zagreb1,0.045880931408425064
+Molar refractivity,scaffold_nested,0,neighbor_zagreb2,-0.014280807749742764
+Molar refractivity,scaffold_nested,0,wiener,0.01059737498852158
+Molar refractivity,scaffold_nested,0,harary,0.6632176974364734
+Molar refractivity,scaffold_nested,0,hyper_wiener,0.02977358805262966
+Molar refractivity,scaffold_nested,0,eccentric_connectivity,1.0255039662449448
+Molar refractivity,scaffold_nested,0,degree_distance,0.29774823830528196
+Molar refractivity,scaffold_nested,0,gutman,0.5496309183538515
+Molar refractivity,scaffold_nested,0,balaban_j,0.8184121445779878
+Molar refractivity,scaffold_nested,1,zagreb1,-0.01771809318550268
+Molar refractivity,scaffold_nested,1,zagreb2,2.4618776397648814
+Molar refractivity,scaffold_nested,1,randic,0.7270250888005853
+Molar refractivity,scaffold_nested,1,abc,5.265251921683953
+Molar refractivity,scaffold_nested,1,ga,7.639852996113238
+Molar refractivity,scaffold_nested,1,harmonic,4.392513259473587
+Molar refractivity,scaffold_nested,1,sum_connectivity,5.727822087445132
+Molar refractivity,scaffold_nested,1,forgotten,4.700637765056362
+Molar refractivity,scaffold_nested,1,hyper_zagreb,3.8605898110808115
+Molar refractivity,scaffold_nested,1,sombor,0.10776132252481974
+Molar refractivity,scaffold_nested,1,reduced_sombor,5.181940449664052
+Molar refractivity,scaffold_nested,1,neighbor_zagreb1,3.6872996661753112
+Molar refractivity,scaffold_nested,1,neighbor_zagreb2,5.880443111728435
+Molar refractivity,scaffold_nested,2,zagreb1,2.2203652540319823
+Molar refractivity,scaffold_nested,2,zagreb2,0.05435699924037642
+Molar refractivity,scaffold_nested,2,randic,1.1889387577842405
+Molar refractivity,scaffold_nested,2,abc,5.222436282384642
+Molar refractivity,scaffold_nested,2,ga,12.443370253752802
+Molar refractivity,scaffold_nested,2,harmonic,7.044162450279859
+Molar refractivity,scaffold_nested,2,sum_connectivity,8.829445283102645
+Molar refractivity,scaffold_nested,2,forgotten,6.192457293341573
+Molar refractivity,scaffold_nested,2,hyper_zagreb,2.315796051384475
+Molar refractivity,scaffold_nested,2,sombor,0.22287745086427363
+Molar refractivity,scaffold_nested,2,reduced_sombor,3.177555306298759
+Molar refractivity,scaffold_nested,2,neighbor_zagreb1,3.792366352922135
+Molar refractivity,scaffold_nested,2,neighbor_zagreb2,3.599984883103933
+Molar refractivity,scaffold_nested,3,zagreb1,1.2184410000639891
+Molar refractivity,scaffold_nested,3,zagreb2,2.947874133385743
+Molar refractivity,scaffold_nested,3,randic,0.7876441234814762
+Molar refractivity,scaffold_nested,3,abc,6.431547064570526
+Molar refractivity,scaffold_nested,3,ga,13.865026685520567
+Molar refractivity,scaffold_nested,3,harmonic,4.036357427907486
+Molar refractivity,scaffold_nested,3,sum_connectivity,8.98980571229701
+Molar refractivity,scaffold_nested,3,forgotten,5.733257173830744
+Molar refractivity,scaffold_nested,3,hyper_zagreb,5.248850542080993
+Molar refractivity,scaffold_nested,3,sombor,-0.022040678078368802
+Molar refractivity,scaffold_nested,3,reduced_sombor,8.356301074121479
+Molar refractivity,scaffold_nested,3,neighbor_zagreb1,4.401800197340976
+Molar refractivity,scaffold_nested,3,neighbor_zagreb2,6.58042698024987
+Molar refractivity,scaffold_nested,4,zagreb1,0.17548118226007894
+Molar refractivity,scaffold_nested,4,zagreb2,-0.22827743127346345
+Molar refractivity,scaffold_nested,4,randic,0.21216822640608637
+Molar refractivity,scaffold_nested,4,abc,-0.3431724281333269
+Molar refractivity,scaffold_nested,4,ga,-0.3008278989611089
+Molar refractivity,scaffold_nested,4,harmonic,-0.06299895239661328
+Molar refractivity,scaffold_nested,4,sum_connectivity,0.5188693865552203
+Molar refractivity,scaffold_nested,4,forgotten,0.2302938027266201
+Molar refractivity,scaffold_nested,4,hyper_zagreb,-0.1383137694579018
+Molar refractivity,scaffold_nested,4,sombor,-0.12839195703256526
+Molar refractivity,scaffold_nested,4,reduced_sombor,-0.0012137397378353398
+Molar refractivity,scaffold_nested,4,neighbor_zagreb1,-0.15467910557545891
+Molar refractivity,scaffold_nested,4,neighbor_zagreb2,-0.07113730708256724
+Molar refractivity,scaffold_nested,4,wiener,-0.1951366387878924
+Molar refractivity,scaffold_nested,4,harary,0.034401315450649325
+Molar refractivity,scaffold_nested,4,hyper_wiener,-0.09632491005397145
+Molar refractivity,scaffold_nested,4,eccentric_connectivity,-0.2925918506948779
+Molar refractivity,scaffold_nested,4,degree_distance,-0.1790651381961398
+Molar refractivity,scaffold_nested,4,gutman,-0.09108295578251102
+Molar refractivity,scaffold_nested,4,balaban_j,0.1230559066608004
+Polarizability,random_nested,0,zagreb1,-0.04598225967117335
+Polarizability,random_nested,0,zagreb2,0.9285928227494082
+Polarizability,random_nested,0,randic,1.3830541971443777
+Polarizability,random_nested,0,abc,1.7829103340182357
+Polarizability,random_nested,0,ga,0.7284931793734475
+Polarizability,random_nested,0,harmonic,1.1300181286210027
+Polarizability,random_nested,0,sum_connectivity,1.0713717986862
+Polarizability,random_nested,0,forgotten,0.7058674117236767
+Polarizability,random_nested,0,hyper_zagreb,0.976316501068282
+Polarizability,random_nested,0,sombor,-0.014931957902614501
+Polarizability,random_nested,0,reduced_sombor,0.3796501230526501
+Polarizability,random_nested,0,neighbor_zagreb1,0.6287741353068402
+Polarizability,random_nested,0,neighbor_zagreb2,0.8220966295058542
+Polarizability,random_nested,0,wiener,2.379927051844742
+Polarizability,random_nested,0,harary,3.6192451430498216
+Polarizability,random_nested,0,hyper_wiener,5.575615328691114
+Polarizability,random_nested,0,eccentric_connectivity,4.252440983309969
+Polarizability,random_nested,0,degree_distance,0.6532382291028006
+Polarizability,random_nested,0,gutman,4.955353172294182
+Polarizability,random_nested,0,balaban_j,0.01130921668471272
+Polarizability,random_nested,1,zagreb1,0.007199376155663817
+Polarizability,random_nested,1,zagreb2,1.8155237107317626
+Polarizability,random_nested,1,randic,0.8905286035546454
+Polarizability,random_nested,1,abc,2.0398494951273953
+Polarizability,random_nested,1,ga,2.0767916847786503
+Polarizability,random_nested,1,harmonic,1.7142670551157082
+Polarizability,random_nested,1,sum_connectivity,1.661376830926257
+Polarizability,random_nested,1,forgotten,2.423871822945238
+Polarizability,random_nested,1,hyper_zagreb,2.5915837912540214
+Polarizability,random_nested,1,sombor,0.09343832292236395
+Polarizability,random_nested,1,reduced_sombor,1.4683012094001089
+Polarizability,random_nested,1,neighbor_zagreb1,0.5959088167320677
+Polarizability,random_nested,1,neighbor_zagreb2,1.4585332064616083
+Polarizability,random_nested,1,wiener,2.5229582899024123
+Polarizability,random_nested,1,harary,2.964027050387391
+Polarizability,random_nested,1,hyper_wiener,5.193189753975869
+Polarizability,random_nested,1,eccentric_connectivity,3.1260061915954696
+Polarizability,random_nested,1,degree_distance,0.37919922693992364
+Polarizability,random_nested,1,gutman,4.575843273381085
+Polarizability,random_nested,1,balaban_j,-0.01600055026957108
+Polarizability,random_nested,2,zagreb1,0.06692791200400805
+Polarizability,random_nested,2,zagreb2,2.9390286326763007
+Polarizability,random_nested,2,randic,0.9198973809711173
+Polarizability,random_nested,2,abc,1.767380952551806
+Polarizability,random_nested,2,ga,1.247658807574231
+Polarizability,random_nested,2,harmonic,2.211562776758412
+Polarizability,random_nested,2,sum_connectivity,2.1719686553874205
+Polarizability,random_nested,2,forgotten,1.4022889932507954
+Polarizability,random_nested,2,hyper_zagreb,1.9532508505283541
+Polarizability,random_nested,2,sombor,0.10535326196941788
+Polarizability,random_nested,2,reduced_sombor,1.204975359083471
+Polarizability,random_nested,2,neighbor_zagreb1,1.1497756458265402
+Polarizability,random_nested,2,neighbor_zagreb2,1.2920178282975203
+Polarizability,random_nested,2,wiener,1.3931005009355293
+Polarizability,random_nested,2,harary,2.7026455398279006
+Polarizability,random_nested,2,hyper_wiener,0.7928609867999354
+Polarizability,random_nested,2,eccentric_connectivity,0.23752861301802705
+Polarizability,random_nested,2,degree_distance,-0.005409035867289136
+Polarizability,random_nested,2,gutman,2.2097675834911525
+Polarizability,random_nested,2,balaban_j,0.17844460394116557
+Polarizability,random_nested,3,zagreb1,-0.03379792812076823
+Polarizability,random_nested,3,zagreb2,0.40436317286188805
+Polarizability,random_nested,3,randic,-0.10491001272669345
+Polarizability,random_nested,3,abc,0.1340497383049501
+Polarizability,random_nested,3,ga,1.804493335040074
+Polarizability,random_nested,3,harmonic,0.9965765044835191
+Polarizability,random_nested,3,sum_connectivity,1.2515646163877459
+Polarizability,random_nested,3,forgotten,1.8425296050917084
+Polarizability,random_nested,3,hyper_zagreb,1.4372855123980863
+Polarizability,random_nested,3,sombor,0.051091226005204014
+Polarizability,random_nested,3,reduced_sombor,2.1325624711799653
+Polarizability,random_nested,3,neighbor_zagreb1,1.114407498150325
+Polarizability,random_nested,3,neighbor_zagreb2,0.08778621287372479
+Polarizability,random_nested,3,wiener,0.8122295827047168
+Polarizability,random_nested,3,harary,0.2548158870354023
+Polarizability,random_nested,3,hyper_wiener,2.562265844847449
+Polarizability,random_nested,3,eccentric_connectivity,1.120604626012544
+Polarizability,random_nested,3,degree_distance,-0.3038028547707163
+Polarizability,random_nested,3,gutman,1.0423744657110265
+Polarizability,random_nested,3,balaban_j,-0.014802492839531122
+Polarizability,random_nested,4,zagreb1,0.301288849046632
+Polarizability,random_nested,4,zagreb2,0.5025208968163613
+Polarizability,random_nested,4,randic,0.12227610748019532
+Polarizability,random_nested,4,abc,2.0854741667183
+Polarizability,random_nested,4,ga,2.932003317405333
+Polarizability,random_nested,4,harmonic,1.3127667501890037
+Polarizability,random_nested,4,sum_connectivity,2.3479922646329108
+Polarizability,random_nested,4,forgotten,1.7603514970684682
+Polarizability,random_nested,4,hyper_zagreb,1.133403773426827
+Polarizability,random_nested,4,sombor,0.013377402083445311
+Polarizability,random_nested,4,reduced_sombor,1.6858419661844508
+Polarizability,random_nested,4,neighbor_zagreb1,0.47464928771066645
+Polarizability,random_nested,4,neighbor_zagreb2,2.244881065759269
+Polarizability,scaffold_nested,0,zagreb1,0.19418598094291406
+Polarizability,scaffold_nested,0,zagreb2,0.05071205497245419
+Polarizability,scaffold_nested,0,randic,0.6029507774477457
+Polarizability,scaffold_nested,0,abc,0.31969917121165636
+Polarizability,scaffold_nested,0,ga,0.4024199040935443
+Polarizability,scaffold_nested,0,harmonic,0.5815924679570549
+Polarizability,scaffold_nested,0,sum_connectivity,0.37321794532325797
+Polarizability,scaffold_nested,0,forgotten,0.002213807152054148
+Polarizability,scaffold_nested,0,hyper_zagreb,0.020620614497478585
+Polarizability,scaffold_nested,0,sombor,0.07008670579006929
+Polarizability,scaffold_nested,0,reduced_sombor,0.021394246109329985
+Polarizability,scaffold_nested,0,neighbor_zagreb1,0.01833215412919742
+Polarizability,scaffold_nested,0,neighbor_zagreb2,-0.005548997188353244
+Polarizability,scaffold_nested,0,wiener,0.006074079884277861
+Polarizability,scaffold_nested,0,harary,0.265246041074808
+Polarizability,scaffold_nested,0,hyper_wiener,0.012103288896823638
+Polarizability,scaffold_nested,0,eccentric_connectivity,0.4119220493675632
+Polarizability,scaffold_nested,0,degree_distance,0.12430495867334787
+Polarizability,scaffold_nested,0,gutman,0.2224746272888832
+Polarizability,scaffold_nested,0,balaban_j,0.3296366718621
+Polarizability,scaffold_nested,1,zagreb1,-0.004279169543592154
+Polarizability,scaffold_nested,1,zagreb2,0.9778901823712596
+Polarizability,scaffold_nested,1,randic,0.28803302416297155
+Polarizability,scaffold_nested,1,abc,2.0985463437985725
+Polarizability,scaffold_nested,1,ga,3.0351450428333187
+Polarizability,scaffold_nested,1,harmonic,1.7426228015591527
+Polarizability,scaffold_nested,1,sum_connectivity,2.2804902926652515
+Polarizability,scaffold_nested,1,forgotten,1.8694891862805065
+Polarizability,scaffold_nested,1,hyper_zagreb,1.5334999394910076
+Polarizability,scaffold_nested,1,sombor,0.04858021799600656
+Polarizability,scaffold_nested,1,reduced_sombor,2.0726773306104023
+Polarizability,scaffold_nested,1,neighbor_zagreb1,1.4724399588913486
+Polarizability,scaffold_nested,1,neighbor_zagreb2,2.337742635057844
+Polarizability,scaffold_nested,2,zagreb1,0.8662556148183731
+Polarizability,scaffold_nested,2,zagreb2,0.003070169707519188
+Polarizability,scaffold_nested,2,randic,0.48937351339322566
+Polarizability,scaffold_nested,2,abc,2.0703200827869686
+Polarizability,scaffold_nested,2,ga,4.910552494066854
+Polarizability,scaffold_nested,2,harmonic,2.7885102803587634
+Polarizability,scaffold_nested,2,sum_connectivity,3.485528811129388
+Polarizability,scaffold_nested,2,forgotten,2.4700153864287406
+Polarizability,scaffold_nested,2,hyper_zagreb,0.9048581240485742
+Polarizability,scaffold_nested,2,sombor,0.08539622856087759
+Polarizability,scaffold_nested,2,reduced_sombor,1.2431802495431048
+Polarizability,scaffold_nested,2,neighbor_zagreb1,1.5080192722093428
+Polarizability,scaffold_nested,2,neighbor_zagreb2,1.435423210191921
+Polarizability,scaffold_nested,3,zagreb1,0.48137547768411687
+Polarizability,scaffold_nested,3,zagreb2,1.1725052224931531
+Polarizability,scaffold_nested,3,randic,0.30869623434952165
+Polarizability,scaffold_nested,3,abc,2.5746408047840115
+Polarizability,scaffold_nested,3,ga,5.503210013862008
+Polarizability,scaffold_nested,3,harmonic,1.6074485877782994
+Polarizability,scaffold_nested,3,sum_connectivity,3.5792555581984056
+Polarizability,scaffold_nested,3,forgotten,2.2820693252665007
+Polarizability,scaffold_nested,3,hyper_zagreb,2.0869565612685586
+Polarizability,scaffold_nested,3,sombor,-0.007143224129078751
+Polarizability,scaffold_nested,3,reduced_sombor,3.3189287190543753
+Polarizability,scaffold_nested,3,neighbor_zagreb1,1.7611447445294766
+Polarizability,scaffold_nested,3,neighbor_zagreb2,2.6369443197087836
+Polarizability,scaffold_nested,4,zagreb1,0.056952825491147864
+Polarizability,scaffold_nested,4,zagreb2,-0.10502166606287115
+Polarizability,scaffold_nested,4,randic,0.06374751475676162
+Polarizability,scaffold_nested,4,abc,-0.1530832477616662
+Polarizability,scaffold_nested,4,ga,-0.13353138730365072
+Polarizability,scaffold_nested,4,harmonic,-0.04319528279845297
+Polarizability,scaffold_nested,4,sum_connectivity,0.1892477274970247
+Polarizability,scaffold_nested,4,forgotten,0.08996288997543216
+Polarizability,scaffold_nested,4,hyper_zagreb,-0.06395255540984505
+Polarizability,scaffold_nested,4,sombor,-0.06276941995093957
+Polarizability,scaffold_nested,4,reduced_sombor,-0.00014131267064438903
+Polarizability,scaffold_nested,4,neighbor_zagreb1,-0.07161326641650242
+Polarizability,scaffold_nested,4,neighbor_zagreb2,-0.0395379547893203
+Polarizability,scaffold_nested,4,wiener,-0.0949440606495668
+Polarizability,scaffold_nested,4,harary,0.0009144826627056624
+Polarizability,scaffold_nested,4,hyper_wiener,-0.046421702997574685
+Polarizability,scaffold_nested,4,eccentric_connectivity,-0.13556274483905834
+Polarizability,scaffold_nested,4,degree_distance,-0.0846522427427134
+Polarizability,scaffold_nested,4,gutman,-0.04717782220212437
+Polarizability,scaffold_nested,4,balaban_j,0.02599507769571776
+Complexity,random_nested,0,zagreb1,-0.17467220809123774
+Complexity,random_nested,0,zagreb2,-0.5757542686144745
+Complexity,random_nested,0,randic,-0.12711084700554237
+Complexity,random_nested,0,abc,0.052055869046596114
+Complexity,random_nested,0,ga,-0.1623351585551333
+Complexity,random_nested,0,harmonic,0.4625681223100301
+Complexity,random_nested,0,sum_connectivity,-0.21425289994745783
+Complexity,random_nested,0,forgotten,2.9370686782916477
+Complexity,random_nested,0,hyper_zagreb,0.032061694821616984
+Complexity,random_nested,0,sombor,2.230245446585664
+Complexity,random_nested,0,reduced_sombor,2.570522776858856
+Complexity,random_nested,0,neighbor_zagreb1,0.8900452561986498
+Complexity,random_nested,0,neighbor_zagreb2,2.2634263024948638
+Complexity,random_nested,0,wiener,0.603059928271486
+Complexity,random_nested,0,harary,2.8595854618222147
+Complexity,random_nested,0,hyper_wiener,-0.19409919539179582
+Complexity,random_nested,0,eccentric_connectivity,2.739631807738314
+Complexity,random_nested,0,degree_distance,-0.5080393320972305
+Complexity,random_nested,0,gutman,0.1834741564584391
+Complexity,random_nested,0,balaban_j,0.02055489446088643
+Complexity,random_nested,1,zagreb1,6.640041838988537
+Complexity,random_nested,1,zagreb2,113.41250365356454
+Complexity,random_nested,1,randic,12.529427762055727
+Complexity,random_nested,1,abc,182.48446427331
+Complexity,random_nested,1,ga,-0.20274952542872454
+Complexity,random_nested,1,harmonic,56.046064516268245
+Complexity,random_nested,1,sum_connectivity,-0.6648860058433257
+Complexity,random_nested,1,forgotten,1.5882791979241007
+Complexity,random_nested,1,hyper_zagreb,33.876130454761174
+Complexity,random_nested,1,sombor,46.23678600830676
+Complexity,random_nested,1,reduced_sombor,45.180752996692235
+Complexity,random_nested,1,neighbor_zagreb1,33.10811205908321
+Complexity,random_nested,1,neighbor_zagreb2,51.90687071195371
+Complexity,random_nested,2,zagreb1,18.62882790425329
+Complexity,random_nested,2,zagreb2,145.2487964996141
+Complexity,random_nested,2,randic,24.325431589600317
+Complexity,random_nested,2,abc,175.97104534325882
+Complexity,random_nested,2,ga,-0.9410799327789391
+Complexity,random_nested,2,harmonic,74.11749925741704
+Complexity,random_nested,2,sum_connectivity,-2.9149039177176332
+Complexity,random_nested,2,forgotten,3.4790018925186788
+Complexity,random_nested,2,hyper_zagreb,40.85727621456135
+Complexity,random_nested,2,sombor,55.760181887817076
+Complexity,random_nested,2,reduced_sombor,77.0782665708983
+Complexity,random_nested,2,neighbor_zagreb1,20.226552245830344
+Complexity,random_nested,2,neighbor_zagreb2,3.025692388752694
+Complexity,random_nested,2,wiener,3.669286761542428
+Complexity,random_nested,2,harary,140.2954191763904
+Complexity,random_nested,2,hyper_wiener,-2.128943615705437
+Complexity,random_nested,2,eccentric_connectivity,98.57162678511023
+Complexity,random_nested,2,degree_distance,8.730639263566271
+Complexity,random_nested,2,gutman,41.17510804417928
+Complexity,random_nested,2,balaban_j,67.46250835359155
+Complexity,random_nested,3,zagreb1,36.91385756625321
+Complexity,random_nested,3,zagreb2,94.1198817619563
+Complexity,random_nested,3,randic,39.15753378085092
+Complexity,random_nested,3,abc,140.27068752293397
+Complexity,random_nested,3,ga,35.64512382077012
+Complexity,random_nested,3,harmonic,36.15552140458872
+Complexity,random_nested,3,sum_connectivity,4.878467938275087
+Complexity,random_nested,3,forgotten,1.8648612947124277
+Complexity,random_nested,3,hyper_zagreb,26.85760739654869
+Complexity,random_nested,3,sombor,55.96077169736361
+Complexity,random_nested,3,reduced_sombor,43.22754029076309
+Complexity,random_nested,3,neighbor_zagreb1,69.72636899330115
+Complexity,random_nested,3,neighbor_zagreb2,-1.567895620208948
+Complexity,random_nested,4,zagreb1,-1.2684133159023034
+Complexity,random_nested,4,zagreb2,100.81786145886969
+Complexity,random_nested,4,randic,23.10852575256626
+Complexity,random_nested,4,abc,53.501139298908285
+Complexity,random_nested,4,ga,-0.08621717664071724
+Complexity,random_nested,4,harmonic,37.789211312303244
+Complexity,random_nested,4,sum_connectivity,0.8920112344082838
+Complexity,random_nested,4,forgotten,-0.6797801144399032
+Complexity,random_nested,4,hyper_zagreb,29.313029802079882
+Complexity,random_nested,4,sombor,15.583121502204028
+Complexity,random_nested,4,reduced_sombor,33.2996930859538
+Complexity,random_nested,4,neighbor_zagreb1,9.445113613853357
+Complexity,random_nested,4,neighbor_zagreb2,-4.0747819154252145
+Complexity,random_nested,4,wiener,-0.4483112288913773
+Complexity,random_nested,4,harary,37.82093857413792
+Complexity,random_nested,4,hyper_wiener,14.697464515033028
+Complexity,random_nested,4,eccentric_connectivity,44.946525290138496
+Complexity,random_nested,4,degree_distance,0.9844803694412448
+Complexity,random_nested,4,gutman,19.04446236798494
+Complexity,random_nested,4,balaban_j,2.343707912839548
+Complexity,scaffold_nested,0,zagreb1,12.432658100680252
+Complexity,scaffold_nested,0,zagreb2,69.95123654600368
+Complexity,scaffold_nested,0,randic,-4.589687701398678
+Complexity,scaffold_nested,0,abc,103.62685572197799
+Complexity,scaffold_nested,0,ga,-1.797736577772818
+Complexity,scaffold_nested,0,harmonic,25.319817825179577
+Complexity,scaffold_nested,0,sum_connectivity,-3.0119276625198212
+Complexity,scaffold_nested,0,forgotten,16.41950825114293
+Complexity,scaffold_nested,0,hyper_zagreb,6.123393274494553
+Complexity,scaffold_nested,0,sombor,39.50371957836203
+Complexity,scaffold_nested,0,reduced_sombor,48.373795230473405
+Complexity,scaffold_nested,0,neighbor_zagreb1,7.01780188228979
+Complexity,scaffold_nested,0,neighbor_zagreb2,0.43689673085221725
+Complexity,scaffold_nested,0,wiener,19.675447257665077
+Complexity,scaffold_nested,0,harary,99.61310435740349
+Complexity,scaffold_nested,0,hyper_wiener,-6.564139029268252
+Complexity,scaffold_nested,0,eccentric_connectivity,130.52798160602953
+Complexity,scaffold_nested,0,degree_distance,46.74397030729284
+Complexity,scaffold_nested,0,gutman,59.624229549083864
+Complexity,scaffold_nested,0,balaban_j,22.099541690185305
+Complexity,scaffold_nested,1,zagreb1,-2.481039104961752
+Complexity,scaffold_nested,1,zagreb2,-1.413362581929769
+Complexity,scaffold_nested,1,randic,-0.08742538500865038
+Complexity,scaffold_nested,1,abc,-2.084971590428488
+Complexity,scaffold_nested,1,ga,-0.31925395708401255
+Complexity,scaffold_nested,1,harmonic,0.4194791495252289
+Complexity,scaffold_nested,1,sum_connectivity,-0.4452515346934106
+Complexity,scaffold_nested,1,forgotten,0.13725648615410221
+Complexity,scaffold_nested,1,hyper_zagreb,-1.6381751237931126
+Complexity,scaffold_nested,1,sombor,-0.4925749132462386
+Complexity,scaffold_nested,1,reduced_sombor,-0.33334616897298586
+Complexity,scaffold_nested,1,neighbor_zagreb1,0.3230997764029908
+Complexity,scaffold_nested,1,neighbor_zagreb2,-1.584919281629631
+Complexity,scaffold_nested,1,wiener,-1.2255287314073358
+Complexity,scaffold_nested,1,harary,-1.8120228781053214
+Complexity,scaffold_nested,1,hyper_wiener,0.3025940749510852
+Complexity,scaffold_nested,1,eccentric_connectivity,4.11970420109702
+Complexity,scaffold_nested,1,degree_distance,-1.245498983900005
+Complexity,scaffold_nested,1,gutman,-0.7479102892498843
+Complexity,scaffold_nested,1,balaban_j,-0.8721701797222507
+Complexity,scaffold_nested,2,zagreb1,23.821788594672057
+Complexity,scaffold_nested,2,zagreb2,52.826392183951064
+Complexity,scaffold_nested,2,randic,13.838732641156094
+Complexity,scaffold_nested,2,abc,74.98544522598134
+Complexity,scaffold_nested,2,ga,-0.038021621459452606
+Complexity,scaffold_nested,2,harmonic,11.084148321218866
+Complexity,scaffold_nested,2,sum_connectivity,-1.5411081078446216
+Complexity,scaffold_nested,2,forgotten,17.629880943114077
+Complexity,scaffold_nested,2,hyper_zagreb,-4.154751549802171
+Complexity,scaffold_nested,2,sombor,27.701168498330524
+Complexity,scaffold_nested,2,reduced_sombor,77.36130925693445
+Complexity,scaffold_nested,2,neighbor_zagreb1,26.57565176719107
+Complexity,scaffold_nested,2,neighbor_zagreb2,-6.244099449558772
+Complexity,scaffold_nested,2,wiener,39.07762748333841
+Complexity,scaffold_nested,2,harary,0.8123236182974921
+Complexity,scaffold_nested,2,hyper_wiener,45.804627320130436
+Complexity,scaffold_nested,2,eccentric_connectivity,25.305457872177808
+Complexity,scaffold_nested,2,degree_distance,-1.0835859365547065
+Complexity,scaffold_nested,2,gutman,9.911347401398043
+Complexity,scaffold_nested,2,balaban_j,5.453139530027673
+Complexity,scaffold_nested,3,zagreb1,2.208493758401059
+Complexity,scaffold_nested,3,zagreb2,99.15412947219905
+Complexity,scaffold_nested,3,randic,34.270223773360975
+Complexity,scaffold_nested,3,abc,77.08280023741004
+Complexity,scaffold_nested,3,ga,0.0001025448147828456
+Complexity,scaffold_nested,3,harmonic,53.91763426529998
+Complexity,scaffold_nested,3,sum_connectivity,0.4353387295855242
+Complexity,scaffold_nested,3,forgotten,-1.0494912872923094
+Complexity,scaffold_nested,3,hyper_zagreb,33.19103179086786
+Complexity,scaffold_nested,3,sombor,27.76680082482585
+Complexity,scaffold_nested,3,reduced_sombor,52.10205555585641
+Complexity,scaffold_nested,3,neighbor_zagreb1,2.3343403304755297
+Complexity,scaffold_nested,3,neighbor_zagreb2,-2.3115819185348387
+Complexity,scaffold_nested,3,wiener,-0.09614683841632257
+Complexity,scaffold_nested,3,harary,77.02247743451855
+Complexity,scaffold_nested,3,hyper_wiener,-1.3399857337503007
+Complexity,scaffold_nested,3,eccentric_connectivity,126.43211523814361
+Complexity,scaffold_nested,3,degree_distance,-3.3703711409496875
+Complexity,scaffold_nested,3,gutman,6.633579177239037
+Complexity,scaffold_nested,3,balaban_j,47.37958180502759
+Complexity,scaffold_nested,4,zagreb1,9.211292445937834
+Complexity,scaffold_nested,4,zagreb2,126.47668123026862
+Complexity,scaffold_nested,4,randic,53.33864834069525
+Complexity,scaffold_nested,4,abc,78.33339737906223
+Complexity,scaffold_nested,4,ga,-1.3828334090112548
+Complexity,scaffold_nested,4,harmonic,55.75506143888337
+Complexity,scaffold_nested,4,sum_connectivity,0.25816609800682927
+Complexity,scaffold_nested,4,forgotten,8.07988559267719
+Complexity,scaffold_nested,4,hyper_zagreb,47.729966107488636
+Complexity,scaffold_nested,4,sombor,21.83389397160937
+Complexity,scaffold_nested,4,reduced_sombor,57.61529304336932
+Complexity,scaffold_nested,4,neighbor_zagreb1,15.254592020726012
+Complexity,scaffold_nested,4,neighbor_zagreb2,4.558721053607712
+Complexity,scaffold_nested,4,wiener,7.35035434682767
+Complexity,scaffold_nested,4,harary,81.29050495026317
+Complexity,scaffold_nested,4,hyper_wiener,26.305963364670664
+Complexity,scaffold_nested,4,eccentric_connectivity,115.85240206496447
+Complexity,scaffold_nested,4,degree_distance,31.969285032655
+Complexity,scaffold_nested,4,gutman,62.637323457639994
+Complexity,scaffold_nested,4,balaban_j,11.641263490585308
+Surface tension,random_nested,0,zagreb1,1.8211569038549666
+Surface tension,random_nested,0,zagreb2,14.545386278548571
+Surface tension,random_nested,0,randic,9.602996046523458
+Surface tension,random_nested,0,abc,12.380692665678406
+Surface tension,random_nested,0,ga,0.9335009003850143
+Surface tension,random_nested,0,harmonic,5.38581297808617
+Surface tension,random_nested,0,sum_connectivity,-0.004357162254759572
+Surface tension,random_nested,0,forgotten,2.3740125954023523
+Surface tension,random_nested,0,hyper_zagreb,1.0686769676137826
+Surface tension,random_nested,0,sombor,4.228719765645446
+Surface tension,random_nested,0,reduced_sombor,3.04201090098057
+Surface tension,random_nested,0,neighbor_zagreb1,0.13065257145669626
+Surface tension,random_nested,0,neighbor_zagreb2,3.780078690832154
+Surface tension,random_nested,0,wiener,9.067382703504103
+Surface tension,random_nested,0,harary,10.185076521387796
+Surface tension,random_nested,0,hyper_wiener,36.54951929536113
+Surface tension,random_nested,0,eccentric_connectivity,14.002980401176824
+Surface tension,random_nested,0,degree_distance,7.638067783808158
+Surface tension,random_nested,0,gutman,33.283712278921
+Surface tension,random_nested,0,balaban_j,-0.04902339905588775
+Surface tension,random_nested,1,zagreb1,20.502782888592698
+Surface tension,random_nested,1,zagreb2,22.19632256700438
+Surface tension,random_nested,1,randic,57.183675210100816
+Surface tension,random_nested,1,abc,36.33988019944045
+Surface tension,random_nested,1,ga,37.81108486607474
+Surface tension,random_nested,1,harmonic,21.36752817140185
+Surface tension,random_nested,1,sum_connectivity,4.290973971248189
+Surface tension,random_nested,1,forgotten,-0.05183301572136027
+Surface tension,random_nested,1,hyper_zagreb,11.16024224466557
+Surface tension,random_nested,1,sombor,14.83386634152333
+Surface tension,random_nested,1,reduced_sombor,1.6499180125267536
+Surface tension,random_nested,1,neighbor_zagreb1,0.5742996386665122
+Surface tension,random_nested,1,neighbor_zagreb2,9.72868988967051
+Surface tension,random_nested,2,zagreb1,10.271278365615746
+Surface tension,random_nested,2,zagreb2,34.21896295441191
+Surface tension,random_nested,2,randic,27.728369931913914
+Surface tension,random_nested,2,abc,39.190582065557145
+Surface tension,random_nested,2,ga,23.22705911129085
+Surface tension,random_nested,2,harmonic,14.847622511335157
+Surface tension,random_nested,2,sum_connectivity,5.975626789241046
+Surface tension,random_nested,2,forgotten,9.183269049983329
+Surface tension,random_nested,2,hyper_zagreb,6.598915425669253
+Surface tension,random_nested,2,sombor,13.1060421496061
+Surface tension,random_nested,2,reduced_sombor,2.2720600281790433
+Surface tension,random_nested,2,neighbor_zagreb1,0.2298437516993978
+Surface tension,random_nested,2,neighbor_zagreb2,4.936972121485476
+Surface tension,random_nested,3,zagreb1,-0.15762847750123718
+Surface tension,random_nested,3,zagreb2,27.901295622179465
+Surface tension,random_nested,3,randic,9.887936125273551
+Surface tension,random_nested,3,abc,9.437599990080251
+Surface tension,random_nested,3,ga,1.3981519138780758
+Surface tension,random_nested,3,harmonic,13.351722777597155
+Surface tension,random_nested,3,sum_connectivity,2.925508890095483
+Surface tension,random_nested,3,forgotten,-0.40348407355704446
+Surface tension,random_nested,3,hyper_zagreb,11.520320600774031
+Surface tension,random_nested,3,sombor,0.3534633325621602
+Surface tension,random_nested,3,reduced_sombor,2.860194764297307
+Surface tension,random_nested,3,neighbor_zagreb1,0.12855931742554105
+Surface tension,random_nested,3,neighbor_zagreb2,4.129860107990959
+Surface tension,random_nested,3,wiener,13.62013264871037
+Surface tension,random_nested,3,harary,21.639851888360912
+Surface tension,random_nested,3,hyper_wiener,25.082838945129225
+Surface tension,random_nested,3,eccentric_connectivity,-0.12967331130305446
+Surface tension,random_nested,3,degree_distance,4.777759319066722
+Surface tension,random_nested,3,gutman,-0.24645966406924663
+Surface tension,random_nested,3,balaban_j,1.2881569645863382
+Surface tension,random_nested,4,zagreb1,0.20475815097053066
+Surface tension,random_nested,4,zagreb2,-0.45707857180214634
+Surface tension,random_nested,4,randic,0.12281211141830468
+Surface tension,random_nested,4,abc,0.7183674028633199
+Surface tension,random_nested,4,ga,0.6251132161230688
+Surface tension,random_nested,4,harmonic,0.2222790507552883
+Surface tension,random_nested,4,sum_connectivity,0.6149199245879096
+Surface tension,random_nested,4,forgotten,-0.24293857687602483
+Surface tension,random_nested,4,hyper_zagreb,-0.2628596414978567
+Surface tension,random_nested,4,sombor,0.23637256588881553
+Surface tension,random_nested,4,reduced_sombor,-0.12094008704690111
+Surface tension,random_nested,4,neighbor_zagreb1,-0.15371162437119157
+Surface tension,random_nested,4,neighbor_zagreb2,-0.39656469638111974
+Surface tension,scaffold_nested,0,zagreb1,14.051105073548829
+Surface tension,scaffold_nested,0,zagreb2,20.484337401128187
+Surface tension,scaffold_nested,0,randic,42.02307433255513
+Surface tension,scaffold_nested,0,abc,34.07489902797003
+Surface tension,scaffold_nested,0,ga,26.911246878039293
+Surface tension,scaffold_nested,0,harmonic,18.575024024541335
+Surface tension,scaffold_nested,0,sum_connectivity,5.429553972324419
+Surface tension,scaffold_nested,0,forgotten,0.252208403035295
+Surface tension,scaffold_nested,0,hyper_zagreb,7.190197946364771
+Surface tension,scaffold_nested,0,sombor,14.756971492133738
+Surface tension,scaffold_nested,0,reduced_sombor,0.5544618900498307
+Surface tension,scaffold_nested,0,neighbor_zagreb1,0.014235414395285417
+Surface tension,scaffold_nested,0,neighbor_zagreb2,3.371436458203994
+Surface tension,scaffold_nested,1,zagreb1,15.983063557523687
+Surface tension,scaffold_nested,1,zagreb2,14.807700055152058
+Surface tension,scaffold_nested,1,randic,21.623096382176843
+Surface tension,scaffold_nested,1,abc,30.91217824831863
+Surface tension,scaffold_nested,1,ga,24.808369292244983
+Surface tension,scaffold_nested,1,harmonic,9.903179591270916
+Surface tension,scaffold_nested,1,sum_connectivity,4.8146390646678565
+Surface tension,scaffold_nested,1,forgotten,-0.11557825304596872
+Surface tension,scaffold_nested,1,hyper_zagreb,6.824090670683836
+Surface tension,scaffold_nested,1,sombor,14.8145167041294
+Surface tension,scaffold_nested,1,reduced_sombor,-0.09523670558620197
+Surface tension,scaffold_nested,1,neighbor_zagreb1,1.1683852229873128
+Surface tension,scaffold_nested,1,neighbor_zagreb2,4.005706680705041
+Surface tension,scaffold_nested,2,zagreb1,19.94482387202862
+Surface tension,scaffold_nested,2,zagreb2,21.96727218612122
+Surface tension,scaffold_nested,2,randic,37.97527622244284
+Surface tension,scaffold_nested,2,abc,26.032867446244996
+Surface tension,scaffold_nested,2,ga,35.24668671260518
+Surface tension,scaffold_nested,2,harmonic,7.800995841045742
+Surface tension,scaffold_nested,2,sum_connectivity,7.920769797600587
+Surface tension,scaffold_nested,2,forgotten,10.252379109708562
+Surface tension,scaffold_nested,2,hyper_zagreb,0.01940763394637912
+Surface tension,scaffold_nested,2,sombor,13.312337639902669
+Surface tension,scaffold_nested,2,reduced_sombor,1.768062359192496
+Surface tension,scaffold_nested,2,neighbor_zagreb1,-0.7273437223513781
+Surface tension,scaffold_nested,2,neighbor_zagreb2,11.980266209701043
+Surface tension,scaffold_nested,3,zagreb1,-0.053368008338803105
+Surface tension,scaffold_nested,3,zagreb2,0.695115284496796
+Surface tension,scaffold_nested,3,randic,-0.40956222605709414
+Surface tension,scaffold_nested,3,abc,-0.5605730832385977
+Surface tension,scaffold_nested,3,ga,-0.3402276050354683
+Surface tension,scaffold_nested,3,harmonic,-0.2768845058008793
+Surface tension,scaffold_nested,3,sum_connectivity,-0.3831935561181304
+Surface tension,scaffold_nested,3,forgotten,0.08845844108937798
+Surface tension,scaffold_nested,3,hyper_zagreb,0.4176740552454309
+Surface tension,scaffold_nested,3,sombor,-0.12465329791698423
+Surface tension,scaffold_nested,3,reduced_sombor,-0.00999352012294139
+Surface tension,scaffold_nested,3,neighbor_zagreb1,0.7904617375469485
+Surface tension,scaffold_nested,3,neighbor_zagreb2,1.3701130342475696
+Surface tension,scaffold_nested,3,wiener,0.146682415996667
+Surface tension,scaffold_nested,3,harary,0.042470580708443964
+Surface tension,scaffold_nested,3,hyper_wiener,0.12378184005737473
+Surface tension,scaffold_nested,3,eccentric_connectivity,-0.37862395463439713
+Surface tension,scaffold_nested,3,degree_distance,0.10610277254194678
+Surface tension,scaffold_nested,3,gutman,0.024323201879948186
+Surface tension,scaffold_nested,3,balaban_j,-0.2648435881349176
+Surface tension,scaffold_nested,4,zagreb1,4.965411228112265
+Surface tension,scaffold_nested,4,zagreb2,17.070296931342646
+Surface tension,scaffold_nested,4,randic,16.105102578079535
+Surface tension,scaffold_nested,4,abc,24.797094213835152
+Surface tension,scaffold_nested,4,ga,5.868062618609864
+Surface tension,scaffold_nested,4,harmonic,12.616686070388878
+Surface tension,scaffold_nested,4,sum_connectivity,1.2809558276434792
+Surface tension,scaffold_nested,4,forgotten,0.8787177013674181
+Surface tension,scaffold_nested,4,hyper_zagreb,7.647138064137373
+Surface tension,scaffold_nested,4,sombor,6.405546326327078
+Surface tension,scaffold_nested,4,reduced_sombor,2.682074808996284
+Surface tension,scaffold_nested,4,neighbor_zagreb1,1.436978980549479
+Surface tension,scaffold_nested,4,neighbor_zagreb2,6.0038365353035985

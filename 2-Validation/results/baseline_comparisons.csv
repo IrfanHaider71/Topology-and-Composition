@@ -1,0 +1,151 @@
+property,validation,baseline,MAE_difference_topology_minus_baseline,conditional_bootstrap_95_low,conditional_bootstrap_95_high,interval_scope
+Boiling Point,cluster_nested,mean,-50.57169643014406,-71.92916147909592,-31.278718194500755,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,cluster_nested,size_ridge,-0.5317410697241597,-3.7639642687125794,2.2654660511305726,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,cluster_nested,size_polynomial_ridge,-0.2541775739707947,-3.649106932132197,2.594592671111314,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,cluster_nested,composition_ridge,4.48307365996101,-1.4450788765408396,10.233962258816941,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,cluster_nested,fingerprint_ridge,-26.47902511105412,-43.053223306726935,-10.98624121712471,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,mean,-47.25217634359442,-68.56911016969548,-27.14016220940808,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,size_ridge,3.321645902493289,0.6366295999876903,5.852906587596496,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,size_polynomial_ridge,-0.023137184104201805,-5.54264365219097,4.969295245306059,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,composition_ridge,11.308665144687664,4.818074104697556,18.45242111730333,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,fingerprint_ridge,-19.587356377463607,-34.67220254333931,-4.816232139704573,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,mean,-41.66812917698973,-58.878577099873034,-24.43631114826342,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,size_ridge,6.822204972851646,2.2102569327448096,11.867378650361436,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,size_polynomial_ridge,6.219668624940703,1.441654935141123,11.850702144889299,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,composition_ridge,17.046711062319623,8.737464163371783,26.282795462043563,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,fingerprint_ridge,-16.494707271879744,-33.478720186834735,-1.6261288559623734,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,mean,-75.57148190598505,-107.5186688403436,-46.04689360378461,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,size_ridge,-10.031597028415982,-20.65470872716717,-0.8794667918849678,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,size_polynomial_ridge,-10.391064668901008,-20.500620437954836,-0.7627964866629754,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,composition_ridge,0.5689560692142397,-9.925216789911094,10.528880175481017,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,fingerprint_ridge,-52.44414976037146,-79.33159170997313,-28.777819941839844,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,mean,-85.75173611991735,-116.06205300954065,-56.76209668817816,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,size_ridge,-9.45565764003922,-18.057833188373543,-2.173185320340892,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,size_polynomial_ridge,-10.576264564196212,-20.03933562701309,-2.5927562392295602,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,composition_ridge,3.2421472870013797,-5.248429165414136,11.03841607306034,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,fingerprint_ridge,-53.783634335769854,-81.59704059479763,-29.758199061473412,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,mean,-77.84893365683257,-108.85202393589917,-49.394370302070804,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,size_ridge,-6.490751563128019,-15.20723091117903,1.7959462509588702,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,size_polynomial_ridge,-6.490751563127928,-15.137244012127091,2.1697590882641116,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,composition_ridge,6.786599731490486,-3.1490501545300877,16.414653703030652,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,fingerprint_ridge,-53.93302799725114,-77.56119382134887,-31.372427648253844,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,mean,-5.556759690732642,-8.555419255421686,-2.695952983320806,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,size_ridge,0.45072115828284504,-0.7737991423250751,1.6175675698260423,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,size_polynomial_ridge,0.004245218563907848,-1.4277249703308055,1.3814475316589039,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,composition_ridge,1.9456662735479555,0.6411157799873592,3.39471053051594,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,fingerprint_ridge,-2.667800973486999,-5.473674909284186,-0.23275033851598004,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,mean,-5.545014173270782,-8.418462211206927,-2.837832020998462,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,size_ridge,0.6546187913041946,0.07852360822944486,1.4819271852186549,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,size_polynomial_ridge,-0.05976174497930979,-0.8660771897402927,0.6686589828095899,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,composition_ridge,2.2940167666904236,0.960847869488582,3.790118803814346,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,fingerprint_ridge,-2.0574179019770233,-4.102943438812282,0.0098421069187159,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,mean,-4.906233267365516,-7.450914810143142,-2.4063493523655706,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,size_ridge,0.8999621508650986,0.058557256904014074,1.8981252351216595,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,size_polynomial_ridge,-0.12083579114271972,-0.8277626361906243,0.5032702917328782,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,composition_ridge,2.606486351965456,1.025313100405174,4.292820670280651,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,fingerprint_ridge,-2.3503460397357956,-4.8204359333641955,-0.11855628250913995,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,mean,-28.754938030933,-41.67179762668676,-16.760879653251752,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,size_ridge,0.33208149609953697,-1.754618538903478,2.258301303291576,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,size_polynomial_ridge,-0.30916988722603117,-3.0703885689318415,2.340503802806906,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,composition_ridge,0.6485093698639428,-3.3607904008515157,4.560541890958721,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,fingerprint_ridge,-14.1686419020262,-25.06618749745917,-4.561222545796967,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,mean,-28.698883920865725,-41.90610978773484,-16.407622829747236,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,size_ridge,0.7661595672269415,-0.9426532996384519,2.4623040708066073,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,size_polynomial_ridge,-0.5034267354832755,-3.1021539670701372,2.0940077583292367,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,composition_ridge,5.975084082214425,2.090851073774612,9.878634296397024,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,fingerprint_ridge,-11.583392982468526,-22.678031794666794,-1.88860052708749,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,mean,-24.993479082462734,-36.97000262976186,-13.965337035777647,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,size_ridge,3.006454897884719,0.21191776173611204,6.268930816114536,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,size_polynomial_ridge,-0.2984833596471611,-1.989606582026331,1.3392794308257143,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,composition_ridge,9.350032853813104,4.332991602864948,14.456931014896636,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,fingerprint_ridge,-7.5753070237942,-17.89541445409158,2.685519891789825,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,mean,-5.2206682866269745,-6.367470261795341,-4.144907501269718,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,size_ridge,0.018180158692427822,-0.0031037044205990093,0.04289888210642787,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,size_polynomial_ridge,0.0139654425615336,-0.007386349480066494,0.037692922929990165,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,composition_ridge,0.05071128123034807,0.03055806350741059,0.07216638807369771,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,fingerprint_ridge,-3.836032637292411,-4.78603529343093,-2.9832819563467052,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,mean,-5.30541519545593,-6.532774121423666,-4.189067190268937,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,size_ridge,0.013834131307589152,-0.007864884274329615,0.036907880307935195,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,size_polynomial_ridge,0.0121640299712248,-0.009334915671849632,0.03508774955693128,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,composition_ridge,0.04676660716956617,0.02757481762702326,0.06671230997982765,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,fingerprint_ridge,-3.72922554701142,-4.62884942241812,-2.95748362623792,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,mean,-5.258082336055081,-6.473125584527216,-4.125631961241797,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,size_ridge,0.02363890412954709,-0.007445308747122056,0.05732726975660287,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,size_polynomial_ridge,0.020080281965506208,-0.010901717687225958,0.05426335927093852,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,composition_ridge,0.06088467465088004,0.03339535281331112,0.09514268416907624,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,fingerprint_ridge,-3.8887153304308937,-4.84569593838667,-3.0707869191744526,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,mean,-16.368341959170007,-20.68323062941883,-12.395672640337132,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,size_ridge,-0.31848004376130046,-1.1457766842571007,0.4931211083808344,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,size_polynomial_ridge,-0.3197080728781466,-1.1685956693897932,0.5761158312956289,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,composition_ridge,2.8164792515715154,2.074672867338625,3.630260047860625,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,fingerprint_ridge,-9.995586449925048,-13.272451174474448,-6.862768298967604,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,mean,-17.17869941840064,-21.47750709938329,-13.037948562984147,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,size_ridge,-0.7338187907186561,-1.5058887828117598,0.049282501568816535,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,size_polynomial_ridge,-0.6880271044029141,-1.4454739822838394,0.07449214461120739,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,composition_ridge,2.517080938372898,1.861601964811659,3.2330507270018423,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,fingerprint_ridge,-9.977730589311188,-13.092086418276674,-7.148863956020074,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,mean,-16.321512752261402,-20.981701559713056,-12.208836623170978,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,size_ridge,-0.13492333115434013,-0.7472046867142712,0.542262687396077,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,size_polynomial_ridge,-0.046200392152227446,-0.7064307559509209,0.6096673464952724,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,composition_ridge,3.15934821176318,2.1989298592133695,4.1965744266706535,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,fingerprint_ridge,-9.558313656578855,-12.795786512483843,-6.657307312543589,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,mean,-39.95533738350841,-52.3108179352084,-28.75932729544326,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,size_ridge,-1.2935464615907786,-3.6140572742006767,1.2361409592884154,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,size_polynomial_ridge,-1.2935464615908396,-3.7223028863259295,1.1835014861142619,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,composition_ridge,5.8864095435026025,2.687398753096154,9.306509885475075,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,fingerprint_ridge,-24.600699757018052,-32.737811894306496,-16.791636548015553,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,mean,-41.47650261333684,-53.858131364326375,-30.112652743560634,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,size_ridge,-2.3723080440795106,-4.480110239832577,-0.15798220174537986,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,size_polynomial_ridge,-4.507333469184727,-7.537060143593451,-1.7910057822382441,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,composition_ridge,4.182856927606388,0.7842789677772533,7.522161824685095,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,fingerprint_ridge,-23.886838956298952,-31.545848741725173,-17.16340876145856,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,mean,-40.933513768227364,-54.10819828414029,-29.2400170220221,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,size_ridge,-2.809363104982888,-5.127860320916017,-0.7221490532450351,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,size_polynomial_ridge,-3.0187047456782374,-5.714188132866789,-0.500350141403235,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,composition_ridge,4.115761643242853,0.8033498282765451,7.42851332427887,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,fingerprint_ridge,-25.054838373751217,-33.317030555824736,-17.7179260490225,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,mean,-64.37924069264673,-81.36321313804773,-49.46144980906046,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,size_ridge,-1.34308679133933,-3.9001577027046377,0.9900619885107984,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,size_polynomial_ridge,-2.6093230592735113,-5.710455642567589,0.2801064517865465,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,composition_ridge,8.355324639768275,6.2508886095437015,10.673560455889982,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,fingerprint_ridge,-43.69947289084609,-56.51377831060846,-31.63944948719716,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,mean,-65.57517181429199,-81.82061916043665,-51.110391737379146,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,size_ridge,-1.0994122450173838,-2.6822166614768213,0.5169830681205155,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,size_polynomial_ridge,-2.0456731429399513,-4.995322501611961,0.2155872890778406,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,composition_ridge,8.424975904357796,6.775236776685165,10.134238419568701,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,fingerprint_ridge,-42.982858566933466,-55.56977061255353,-32.26238630153036,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,mean,-64.70313412233673,-80.343148786483,-50.28310038287332,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,size_ridge,-0.4741713325946614,-2.8672511543109844,1.8716890222500873,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,size_polynomial_ridge,-2.8530387566550792,-8.758391046457712,1.4683094499538683,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,composition_ridge,8.596785603190204,6.423668957912095,10.901989350631743,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,fingerprint_ridge,-44.57189251520539,-56.92983100604043,-32.784028562374914,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,mean,-6.49251328825286,-8.200694735948264,-4.783511082704427,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,size_ridge,-0.12872248211607365,-0.45993395684638444,0.2183073145513241,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,size_polynomial_ridge,-0.12928853203908003,-0.46465199629821957,0.19199741565465836,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,composition_ridge,1.1211943198317365,0.8159793217189917,1.45010859109772,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,fingerprint_ridge,-3.9676766682968623,-5.379187899661208,-2.6154590309474433,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,mean,-6.81215742969087,-8.542672645917289,-5.203875697615007,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,size_ridge,-0.29099595521927374,-0.6092745066057402,0.030548612398583946,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,size_polynomial_ridge,-0.27187464820027085,-0.589407123536316,0.012134313253452671,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,composition_ridge,0.9995046528748314,0.7088139574279742,1.3040782648707874,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,fingerprint_ridge,-3.953676753256348,-5.187620003598537,-2.8382146910947843,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,mean,-6.475150841333705,-8.295289585087204,-4.763753429571879,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,size_ridge,-0.0573813229225865,-0.3080430254988508,0.21618229465617966,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,size_polynomial_ridge,-0.02259091545958644,-0.28235168677741873,0.2595547356506052,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,composition_ridge,1.2535958099706537,0.8779112379090808,1.6565311018364308,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,fingerprint_ridge,-3.7919931756443495,-5.101576282967284,-2.671648742651406,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,mean,-0.6635540572845919,-1.74350951847647,0.37271239710391807,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,size_ridge,-0.7772760711192641,-1.8534767338807057,0.2730929455018859,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,size_polynomial_ridge,-0.759727228547826,-1.7593143823966213,0.2810528767222969,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,composition_ridge,0.06903286455638757,-1.2952031180296282,1.6340150670311546,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,fingerprint_ridge,0.4871032015283625,-0.41765854586147955,1.4307512516460328,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,mean,-0.8648929856170507,-1.764217856638336,0.04307850851867063,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,size_ridge,-0.8801398181863946,-1.7965893598726437,0.01491533007029302,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,size_polynomial_ridge,-1.9667545274125477,-3.687337988602113,-0.4914201984267158,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,composition_ridge,0.617182527746745,-0.9285389431811213,2.325273477000704,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,fingerprint_ridge,1.0167524375044688,0.11734390900481069,1.9005463743888655,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,mean,-0.32784563562489044,-1.803430589025595,1.293347985567311,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,size_ridge,-0.8012231628895101,-2.3545077516433284,0.7657837609546345,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,size_polynomial_ridge,-1.935829489851304,-3.2783330300643265,-0.5849206694487169,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,composition_ridge,0.8189599849488349,-1.2411303074123174,3.1559805080867167,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,fingerprint_ridge,1.3341713307720235,-0.019758122264996392,2.800869741608794,conditional on fitted OOF predictions; not refit CV uncertainty

@@ -1,0 +1,20 @@
+{
+  "seed": 20261011,
+  "outer_folds": 5,
+  "outer_repeats": 3,
+  "inner_folds": 3,
+  "permutations": 99,
+  "mw_absolute_tolerance": 0.25,
+  "bootstrap_replicates": 2000,
+  "interval_nominal_coverage": 0.9,
+  "interval_calibration_fraction": 0.25,
+  "group_stress_test": "5-fold GroupKFold on Murcko scaffolds; all acyclic molecules one group; nonstereochemical duplicates share a group",
+  "primary_cohort": "single resolved connected structure with exact heavy-atom agreement and molecular-weight difference <=0.25; source-verified explicit Camiglibose anhydrous correction applied with original values preserved in audit; unresolved forms quarantined",
+  "interpretation": "Exploratory database-value prediction; not experimentally verified physicochemical prediction or clinical efficacy",
+  "units": "Original workbook scales; units remain undocumented until source evidence is recorded",
+  "primary_model": "Ridge regression with descriptor family (degree/distance/combined) and alpha (0.1/10/1000) selected exclusively by inner-fold MAE; nonlinear models are secondary comparisons",
+  "permutation_procedure": "Shuffle y across compounds; rerun nested descriptor-family/alpha selection for the prespecified primary Ridge procedure on one fixed 5-fold outer split; compare OOF R2, BH correction across ten endpoints; does not certify secondary RF/SVR/XGBoost model selection",
+  "uncertainty": "Split-conformal intervals within each outer-training fold, with tuning restricted to proper-training data; assess held-out coverage and widths; grouped coverage is stress-test evidence, not exchangeability-guaranteed",
+  "baseline_comparisons": "Matched held-out predictions for mean, linear graph-size, degree-1/2/3 polynomial graph-size, composition and Morgan-fingerprint Ridge; graph-size polynomial degree/alpha tuned inside CV; target values never supplied as predictors",
+  "implementation_note": "Nonlinear size baseline added before examining comparison outcomes; preliminary interrupted run replaced in full by this protocol"
+}

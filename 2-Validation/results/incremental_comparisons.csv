@@ -1,0 +1,91 @@
+property,validation,model,baseline,MAE_difference,conditional_bootstrap_95_low,conditional_bootstrap_95_high,interval_scope
+Boiling Point,cluster_nested,size_plus_topology_ridge,size_ridge,0.08665671965700243,-2.492433462343722,2.8202101630255947,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,0.36422021541036737,-2.3540943115258792,3.0867671587019583,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,cluster_nested,composition_plus_topology_ridge,composition_ridge,-3.5741125652127685,-9.051247124715207,0.5757633358043296,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,size_plus_topology_ridge,size_ridge,2.7854276172184864,0.7793744842094242,4.878890996741502,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.5593554693790047,-5.481713216653456,3.9248968458038305,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,random_nested,composition_plus_topology_ridge,composition_ridge,-1.1823991734319965,-3.2323892784830757,0.7350753996285444,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,size_plus_topology_ridge,size_ridge,4.034057508490152,0.9447698082437083,7.422153513793919,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,3.43152116057921,-0.8116401582779287,7.785044529569269,conditional on fitted OOF predictions; not refit CV uncertainty
+Boiling Point,scaffold_nested,composition_plus_topology_ridge,composition_ridge,5.467034667092707,2.1940072176277363,9.335417453392848,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,size_plus_topology_ridge,size_ridge,-9.445525473772724,-19.010281420318254,-0.6280430496244219,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,-9.804993114257748,-19.50707217852051,-0.36445259028082727,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,cluster_nested,composition_plus_topology_ridge,composition_ridge,-16.206249893679935,-23.53595895753337,-9.312288378543498,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,size_plus_topology_ridge,size_ridge,-10.467453327498383,-19.13250388248998,-2.660037301491206,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-11.588060251655373,-21.316911192796773,-3.501775102724548,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,random_nested,composition_plus_topology_ridge,composition_ridge,-9.596298162534737,-15.147355721642567,-3.762841343315002,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,size_plus_topology_ridge,size_ridge,-6.460532781869451,-14.448706109098591,2.040152403953478,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-6.46053278186936,-15.07866937464401,2.240008716730286,conditional on fitted OOF predictions; not refit CV uncertainty
+Complexity,scaffold_nested,composition_plus_topology_ridge,composition_ridge,-11.437887169977028,-18.02766132124839,-4.545970898640148,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,size_plus_topology_ridge,size_ridge,0.9692450015737533,-0.31487661586370363,2.2394701730427196,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,0.5227690618548162,-0.7432738046435103,1.7946803083802958,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,cluster_nested,composition_plus_topology_ridge,composition_ridge,-0.24298495152429092,-0.7970260713269232,0.23137631662366134,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,size_plus_topology_ridge,size_ridge,1.2767232951648941,0.42381705391876423,2.3601416936781714,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,size_plus_topology_ridge,size_polynomial_ridge,0.5623427588813895,-0.2335031717467588,1.4075191322410863,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,random_nested,composition_plus_topology_ridge,composition_ridge,-0.013634412652123964,-0.4676883504545904,0.39468896966770045,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,size_plus_topology_ridge,size_ridge,1.6030405069181022,0.6921400913144647,2.5788214227146344,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,0.582242564910284,-0.2008697698933234,1.345097631491254,conditional on fitted OOF predictions; not refit CV uncertainty
+Enthalpy of vaporization,scaffold_nested,composition_plus_topology_ridge,composition_ridge,0.5433234015928332,-0.10748051718196072,1.211228530852211,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,size_plus_topology_ridge,size_ridge,0.9269813491020126,-1.2295307204141426,3.099031068915482,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,0.2857299657764444,-2.594013515733888,3.072592456337044,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,cluster_nested,composition_plus_topology_ridge,composition_ridge,-1.6955162934282908,-4.869399543516099,0.9723115752695047,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,size_plus_topology_ridge,size_ridge,1.1996819693002578,-0.12351310052270296,2.526645369136065,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.06990433340995979,-2.2281653948008233,2.1746986764190055,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,random_nested,composition_plus_topology_ridge,composition_ridge,0.9698906122165719,-0.5553645408754451,2.297760642599852,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,size_plus_topology_ridge,size_ridge,2.735430307630831,0.5864226945999265,5.0668140406209545,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.5695079499010492,-3.120342679042251,1.7584728026026897,conditional on fitted OOF predictions; not refit CV uncertainty
+Flash Point,scaffold_nested,composition_plus_topology_ridge,composition_ridge,4.081405683887539,1.437164716830608,7.253519003003595,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,size_plus_topology_ridge,size_ridge,-0.006657286753925534,-0.02634247087900967,0.011954102017994652,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.010872002884819756,-0.03095803568175354,0.0086444782200073,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,cluster_nested,composition_plus_topology_ridge,composition_ridge,0.016239414227115095,-0.0020214990887116677,0.036982676916111255,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,size_plus_topology_ridge,size_ridge,-0.009439135896900716,-0.029784403912377553,0.009399621585043998,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.011109237233265064,-0.030742124798366625,0.007539311923641137,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,random_nested,composition_plus_topology_ridge,composition_ridge,0.006731781138651472,-0.00602200105147649,0.018101672649189115,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,size_plus_topology_ridge,size_ridge,-0.0024363650291425935,-0.02678389639550455,0.02532484179290851,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.005994987193183476,-0.031205522975940227,0.022480622196005197,conditional on fitted OOF predictions; not refit CV uncertainty
+Heavy Atom Count,scaffold_nested,composition_plus_topology_ridge,composition_ridge,0.01726814634478178,0.00377097181284166,0.029709117738758138,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,size_plus_topology_ridge,size_ridge,-0.5476605550307884,-1.4226588139679384,0.30075278862638927,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.5488885841476345,-1.377374723117618,0.27556527202457737,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,cluster_nested,composition_plus_topology_ridge,composition_ridge,-0.10278087710704882,-0.28842765823629984,0.06901868442719652,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,size_plus_topology_ridge,size_ridge,-0.7583520284374652,-1.579383145385478,0.039972141006462465,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.7125603421217231,-1.4846362857403261,0.03719974661370461,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,random_nested,composition_plus_topology_ridge,composition_ridge,-0.06181023404233961,-0.23239406390798514,0.10719578907281764,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,size_plus_topology_ridge,size_ridge,-0.17790454855562152,-0.7245692246517664,0.42486473392839846,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.08918160955350882,-0.6358677459496572,0.5256650778783825,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar refractivity,scaffold_nested,composition_plus_topology_ridge,composition_ridge,0.01858748193702779,-0.19417955806428505,0.25463824731843454,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,size_plus_topology_ridge,size_ridge,0.14819092759269983,-2.0029274735792586,2.495634366083361,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,0.1481909275926387,-2.1309080722974794,2.552402412007817,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,cluster_nested,composition_plus_topology_ridge,composition_ridge,-0.3858446158533043,-1.7562816626389584,1.018822630085493,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,size_plus_topology_ridge,size_ridge,-0.4741663936688549,-2.7331742244650687,2.074283939166406,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-2.6091918187740704,-5.396673770959411,-0.088649478557616,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,random_nested,composition_plus_topology_ridge,composition_ridge,-1.0123587212591496,-2.080914707102028,0.08342413518303507,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,size_plus_topology_ridge,size_ridge,-0.03025254750734217,-2.2148541079487374,2.1748413809082456,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.2395941882026914,-2.926691279878597,2.2485822141084726,conditional on fitted OOF predictions; not refit CV uncertainty
+Molar volume,scaffold_nested,composition_plus_topology_ridge,composition_ridge,-0.9845161072055806,-2.2402066114121686,0.31088321934072083,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,size_plus_topology_ridge,size_ridge,-2.2200159180196417,-4.522419537236961,0.08118314571634985,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,-3.486252185953823,-6.602668644934415,-0.9206839744364292,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,cluster_nested,composition_plus_topology_ridge,composition_ridge,0.3524137028961524,-0.02887678849091405,0.6747507594198267,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,size_plus_topology_ridge,size_ridge,-1.8689979757277464,-3.8796533868191534,-0.0734786863357952,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-2.815258873650313,-5.479540008620189,-0.6029257959440275,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,random_nested,composition_plus_topology_ridge,composition_ridge,0.039649116967327404,-0.17810296940408843,0.24690837838147525,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,size_plus_topology_ridge,size_ridge,-1.026050692897533,-3.336417086636401,1.4066163051640022,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-3.404918116957951,-8.779688699247645,0.8192979362251737,conditional on fitted OOF predictions; not refit CV uncertainty
+Molecular weight,scaffold_nested,composition_plus_topology_ridge,composition_ridge,0.40857554260680023,0.012511840974260084,0.784625662345225,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,size_plus_topology_ridge,size_ridge,-0.2190674391082131,-0.5450772339543842,0.11419070816088768,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.2196334890312195,-0.5785908913427363,0.11442312984255469,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,cluster_nested,composition_plus_topology_ridge,composition_ridge,-0.030081995062805483,-0.10021995206295696,0.03741963878502508,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,size_plus_topology_ridge,size_ridge,-0.29843550231491334,-0.6046358806452694,0.017189166764191393,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.27931419529591045,-0.5758528517589997,0.02183058397339106,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,random_nested,composition_plus_topology_ridge,composition_ridge,-0.022646558683273383,-0.09019318311098992,0.052463399370191975,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,size_plus_topology_ridge,size_ridge,-0.07314974432410692,-0.29362716125316557,0.1560175661814471,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.038359336861106874,-0.2626601823584226,0.20875996562697455,conditional on fitted OOF predictions; not refit CV uncertainty
+Polarizability,scaffold_nested,composition_plus_topology_ridge,composition_ridge,0.0129902805160135,-0.07410805407237069,0.10744000491590734,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,size_plus_topology_ridge,size_ridge,0.5192251792680396,-0.43947489954491187,1.514649857241713,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,size_plus_topology_ridge,size_polynomial_ridge,0.5367740218394776,-0.5113821740483306,1.5479781649856472,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,cluster_nested,composition_plus_topology_ridge,composition_ridge,0.060443129467078464,-0.8470059632159386,0.9711736842112375,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,size_plus_topology_ridge,size_ridge,0.17710481322961621,-0.6917460175205185,1.0546480483108847,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.9095098959965368,-2.558328446488222,0.490116278228412,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,random_nested,composition_plus_topology_ridge,composition_ridge,-0.8575387286801087,-1.816444780370156,0.07620568320333114,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,size_plus_topology_ridge,size_ridge,0.8611234794666969,-0.14080702766048664,2.1415831862544366,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,size_plus_topology_ridge,size_polynomial_ridge,-0.27348284749509677,-1.0880723958847136,0.4560877004348135,conditional on fitted OOF predictions; not refit CV uncertainty
+Surface tension,scaffold_nested,composition_plus_topology_ridge,composition_ridge,0.449922799917532,-0.753505574393591,1.7448265027872274,conditional on fitted OOF predictions; not refit CV uncertainty
