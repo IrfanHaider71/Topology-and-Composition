@@ -49,7 +49,7 @@
   "3-Results/tables/primary_results.csv": "f24be3a3aaccf3876d60564088bcb7ee2349e5d0714d3075a95b404dabeb5f62",
   "3-Results/tables/s1_curve_coordinates.csv": "5dee3086fc483532252506fb24f32c3e2c3bc8909ae9b912e119f811275d8a6b",
   "3-Results/tables/uncertainty_summary.csv": "35461e6381a1cfb8d88adaf75891da44cfba8ee5cf5d2cbb758f641b6a06e5cc",
-  "README.md": "5b4ca8dc5f916ca23311c109b6c1934792a024276d070494d3d55915535a8501",
+  "README.md": "fc02d6de281da2fd2bf9918fb90c890017b55550b5e356fd225df80f599e0650",
   "requirements.txt": "64b4198086604fb1f6f0c1884ced9bb7e4a25fa16d9b71cfa8af76579ee2b295",
   "verify.py": "d6154bdc2ccd1f8c6e8ff493e9fb3e4d8b47a569a8f1cc6fc4233a8cc1dbac4f"
 }
