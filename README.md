@@ -1,10 +1,10 @@
 # Topology and Composition
 
-Code and data for *Predictive Modelling of Molecular Properties of Antidiabetic Compounds Using Topological and Composition-Based Descriptors*, by Irfan Haider and coauthors.
+Code and data for *Predictive Modelling of Molecular Properties of Antidiabetic Compounds Using Topological and Composition-Enriched Descriptors*, by Irfan Haider and coauthors.
 
 **Journal:** Journal of Molecular Graphics and Modelling
 
-The study examines what molecular topology adds to size and composition in the prediction of ten database-reported attributes of 66 antidiabetic compounds.
+The study examines what molecular topology adds to size and composition in the prediction of ten database-reported attributes of sixty-six antidiabetic compounds.
 
 ## Repository layout
 
@@ -71,10 +71,13 @@ The 66-compound panel distinguishes two directly calculable structural checks, m
 
 The clearest incremental result concerns **computed complexity**. Under repeated random validation, adding topology to the CEB reduced MAE from **44.169 to 34.573 (21.73%)** and increased out-of-fold R² from **0.887 to 0.930**. The seven physicochemical attributes offered no comparable evidence of a general incremental gain. Performance on an independent compound panel remains unknown.
 
-## License & usage
+## License & Usage Policy
 
-These materials accompany the manuscript and support verification and peer review. Contact the authors for reuse or redistribution inquiries. Third-party libraries remain subject to their own licenses.
+Copyright © 2026 Irfan Haider and coauthors.
+
+This repository is provided **solely for transparency and peer review**. Reviewers may inspect and run the code to evaluate the manuscript. Any other use, reproduction, redistribution, or modification requires prior written permission. See [USAGE_NOTICE.txt](USAGE_NOTICE.txt) for the full terms.
 
 ## Contact
 
-**First author** · Irfan Haider · [irfanhaider@mail.dlut.edu.cn](mailto:irfanhaider@mail.dlut.edu.cn)
+**First author:** Irfan Haider | [irfanhaider@mail.dlut.edu.cn](mailto:irfanhaider@mail.dlut.edu.cn)
+
